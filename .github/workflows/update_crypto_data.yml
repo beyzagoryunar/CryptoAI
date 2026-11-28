@@ -43,6 +43,7 @@ jobs:
             echo "Veri setinde yeni bir değişiklik yok, commit atlanıyor."
           else
             git commit -m "Auto-update crypto dataset (Hourly MLOps Ingestion) [skip ci]"
+            git pull --rebase origin main
             git push origin main
             echo "Yeni veriler GitHub reposuna başarıyla yüklendi!"
           fi

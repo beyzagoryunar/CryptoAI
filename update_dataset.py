@@ -39,8 +39,14 @@ def calculate_macd(series, fast=12, slow=26, signal=9):
     macd_hist = macd - macd_signal
     return macd, macd_signal, macd_hist
 
+BINANCE_ENDPOINTS = [
+    "https://data-api.binance.vision/api/v3/klines",  # ABD/GitHub Actions engeli olmayan resmi açık veri sunucusu
+    "https://api-gcp.binance.com/api/v3/klines",
+    "https://api1.binance.com/api/v3/klines",
+    "https://api.binance.com/api/v3/klines",
+]
+
 def fetch_binance_klines(symbol, start_time_ms):
-    url = "https://api.binance.com/api/v3/klines"
     headers = {"User-Agent": "Mozilla/5.0"}
     all_data = []
     cur_start = start_time_ms
@@ -53,25 +59,31 @@ def fetch_binance_klines(symbol, start_time_ms):
             "startTime": cur_start,
             "limit": 1000
         }
-        try:
-            r = requests.get(url, params=params, headers=headers, timeout=15)
-            if r.status_code != 200:
-                print(f"⚠️ Binance API hatası ({symbol}): {r.status_code}")
-                break
-            klines = r.json()
-            if not klines or len(klines) == 0:
-                break
-            all_data.extend(klines)
-            last_kline_open = klines[-1][0]
-            if last_kline_open == cur_start:
-                break
-            cur_start = last_kline_open + 3600000  # 1 saat sonrasından devam et
-            if len(klines) < 1000:
-                break
-            time.sleep(0.3)
-        except Exception as e:
-            print(f"⚠️ Binance istek hatası ({symbol}): {e}")
+        klines = None
+        for url in BINANCE_ENDPOINTS:
+            try:
+                r = requests.get(url, params=params, headers=headers, timeout=15)
+                if r.status_code == 200:
+                    klines = r.json()
+                    break
+                else:
+                    print(f"⚠️ Binance uç nokta uyarısı ({url} - {symbol}): HTTP {r.status_code}, yedek deneniyor...")
+            except Exception as e:
+                print(f"⚠️ Bağlantı uyarısı ({url} - {symbol}): {e}, yedek deneniyor...")
+
+        if klines is None:
+            print(f"❌ Tüm Binance uç noktaları başarısız oldu ({symbol}).")
             break
+        if len(klines) == 0:
+            break
+        all_data.extend(klines)
+        last_kline_open = klines[-1][0]
+        if last_kline_open == cur_start:
+            break
+        cur_start = last_kline_open + 3600000  # 1 saat sonrasından devam et
+        if len(klines) < 1000:
+            break
+        time.sleep(0.3)
 
     return all_data
 
