@@ -1,0 +1,51 @@
+{
+  "dataset_rows": 18138,
+  "test_hours": 168,
+  "test_start": "2026-11-21 16:00:00+00:00",
+  "test_end": "2026-11-28 15:00:00+00:00",
+  "models": {
+    "Informer (Eski Hatalı)": {
+      "mae_usd": 984.84,
+      "rmse_usd": 1067.75,
+      "mape_pct": 1.638,
+      "dir_acc_pct": 47.9,
+      "params": 562881,
+      "train_sec": 1493.33
+    },
+    "Vanilla Transformer (Düzeltilmiş)": {
+      "mae_usd": 363.51,
+      "rmse_usd": 478.41,
+      "mape_pct": 0.604,
+      "dir_acc_pct": 49.7,
+      "params": 69569,
+      "train_sec": 413.45
+    },
+    "Informer (Düzeltilmiş)": {
+      "mae_usd": 554.88,
+      "rmse_usd": 650.53,
+      "mape_pct": 0.921,
+      "dir_acc_pct": 47.9,
+      "params": 84097,
+      "train_sec": 331.89
+    },
+    "Autoformer (Düzeltilmiş)": {
+      "mae_usd": 293.52,
+      "rmse_usd": 432.05,
+      "mape_pct": 0.486,
+      "dir_acc_pct": 50.9,
+      "params": 49090,
+      "train_sec": 228.86
+    },
+    "PatchTST (Düzeltilmiş)": {
+      "mae_usd": 500.43,
+      "rmse_usd": 609.89,
+      "mape_pct": 0.831,
+      "dir_acc_pct": 47.9,
+      "params": 84097,
+      "train_sec": 132.96
+    }
+  },
+  "informer_improvement_pct": 43.66,
+  "ratio_before_fix": 3.36,
+  "ratio_after_fix": 1.89
+}

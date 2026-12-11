@@ -1,0 +1,97 @@
+{
+  "model_name": "AutoformerONNX",
+  "param_count": 49090,
+  "dft_max_abs_diff": 3.0517578125e-05,
+  "dataset_rows": 18449,
+  "dataset_start": "2024-10-26 00:00:00+00:00",
+  "dataset_end": "2026-12-11 14:00:00+00:00",
+  "test_hours": 168,
+  "test_start": "2026-12-04 15:00:00+00:00",
+  "test_end": "2026-12-11 14:00:00+00:00",
+  "export_mode": "opset_17_legacy_single_file",
+  "onnx_fp32_file": "crypto_autoformer_fp32.onnx",
+  "onnx_int8_file": "crypto_autoformer_int8.onnx",
+  "scaler_meta_file": "crypto_autoformer_scaler_meta.json",
+  "external_data_exists_fp32": false,
+  "external_data_exists_int8": false,
+  "sizes_kb": {
+    "pytorch_pt": 211.94,
+    "onnx_fp32": 229.09,
+    "onnx_int8": 108.26
+  },
+  "equivalence": {
+    "allclose_1e4": true,
+    "max_diff_fp32_scaled": 1.341104507446289e-07,
+    "max_diff_fp32_usd": 0.01171875,
+    "mean_diff_fp32_usd": 0.0029994419310241938,
+    "max_diff_int8_usd": 6547.34375,
+    "mean_diff_int8_usd": 5265.3837890625
+  },
+  "mae_usd": {
+    "pytorch_fp32": 603.0,
+    "onnx_fp32": 603.0,
+    "onnx_int8": 4835.62
+  },
+  "rmse_usd": {
+    "pytorch_fp32": 943.52,
+    "onnx_fp32": 943.52,
+    "onnx_int8": 4881.78
+  },
+  "mape_pct": {
+    "pytorch_fp32": 1.32,
+    "onnx_fp32": 1.32,
+    "onnx_int8": 10.32
+  },
+  "latency_ms_cpu": {
+    "pytorch_fp32": 1.231,
+    "onnx_fp32": 0.394,
+    "onnx_int8": 0.382
+  },
+  "last_5_samples": [
+    {
+      "timestamp": "2026-12-11 10:00:00+00:00",
+      "actual_usd": 46843.1015625,
+      "pytorch_usd": 47360.078125,
+      "onnx_fp32_usd": 47360.08203125,
+      "diff_fp32_usd": 0.00390625,
+      "onnx_int8_usd": 42078.14453125,
+      "diff_int8_usd": 5281.93359375
+    },
+    {
+      "timestamp": "2026-12-11 11:00:00+00:00",
+      "actual_usd": 46946.51171875,
+      "pytorch_usd": 47222.52734375,
+      "onnx_fp32_usd": 47222.53125,
+      "diff_fp32_usd": 0.00390625,
+      "onnx_int8_usd": 41705.48828125,
+      "diff_int8_usd": 5517.0390625
+    },
+    {
+      "timestamp": "2026-12-11 12:00:00+00:00",
+      "actual_usd": 46755.91796875,
+      "pytorch_usd": 47321.83203125,
+      "onnx_fp32_usd": 47321.8359375,
+      "diff_fp32_usd": 0.00390625,
+      "onnx_int8_usd": 41842.0078125,
+      "diff_int8_usd": 5479.82421875
+    },
+    {
+      "timestamp": "2026-12-11 13:00:00+00:00",
+      "actual_usd": 46583.1796875,
+      "pytorch_usd": 47141.92578125,
+      "onnx_fp32_usd": 47141.921875,
+      "diff_fp32_usd": 0.00390625,
+      "onnx_int8_usd": 42154.0390625,
+      "diff_int8_usd": 4987.88671875
+    },
+    {
+      "timestamp": "2026-12-11 14:00:00+00:00",
+      "actual_usd": 45842.34375,
+      "pytorch_usd": 46928.921875,
+      "onnx_fp32_usd": 46928.9140625,
+      "diff_fp32_usd": 0.0078125,
+      "onnx_int8_usd": 41449.33203125,
+      "diff_int8_usd": 5479.58984375
+    }
+  ]
+}

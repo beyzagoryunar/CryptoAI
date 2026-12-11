@@ -1,0 +1,44 @@
+{
+  "model_name": "AutoformerONNX",
+  "param_count": 49090,
+  "model_file": "crypto_autoformer_fp32.onnx",
+  "input_name": "input_sequence",
+  "output_name": "predicted_price",
+  "input_shape": [
+    1,
+    24,
+    7
+  ],
+  "feature_cols": [
+    "btc_close",
+    "btc_volume",
+    "eth_close",
+    "sp500_close",
+    "fear_greed_score",
+    "btc_rsi",
+    "btc_macd"
+  ],
+  "target_col": "btc_close",
+  "seq_length": 24,
+  "trained_until_timestamp": "2026-12-04 14:00:00+00:00",
+  "scaler_X_min": [
+    50492.42,
+    0.0,
+    1415.83935546875,
+    4956.259765625,
+    5.0,
+    9.188252819515071,
+    -3088.3323173418758
+  ],
+  "scaler_X_max": [
+    126149.0234375,
+    52444172288.0,
+    4934.7294921875,
+    7842.1201171875,
+    94.0,
+    91.92050174311099,
+    2414.4173537057795
+  ],
+  "scaler_y_min": 50492.42,
+  "scaler_y_max": 126149.0234375
+}
