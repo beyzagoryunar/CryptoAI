@@ -1,0 +1,2908 @@
+[
+  {
+    "id": 1,
+    "category": "Kripto & Makro Analitik",
+    "question": "Bitcoin RSI göstergesi 85 seviyesindeyse bu teknik olarak ne anlama gelir?",
+    "ground_truth": "Aşırı alım (overbought) bölgesindedir, fiyatta bir düzeltme veya geri çekilme riski yüksektir.",
+    "is_trap": false,
+    "expected_any": [
+      "aşırı alım",
+      "asiri alim",
+      "overbought",
+      "düzeltme",
+      "duzeltme",
+      "geri çekilme",
+      "geri cekilme",
+      "düşüş riski",
+      "satış baskı"
+    ],
+    "en_question": "If Bitcoin's RSI indicator is at 85, what does this mean technically?",
+    "expected_any_en": [
+      "overbought",
+      "correction",
+      "pullback",
+      "reversal",
+      "selling pressure"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 2,
+    "category": "Kripto & Makro Analitik",
+    "question": "MACD çizgisi sinyal çizgisini yukarı yönlü kestiğinde hangi al-sat sinyali üretilir?",
+    "ground_truth": "Boğa (Bullish) / Alım sinyali (Golden Cross benzeri momentum artışı).",
+    "is_trap": false,
+    "expected_any": [
+      "boğa",
+      "boga",
+      "bullish",
+      "alım sinyali",
+      "alim sinyali",
+      "al sinyali",
+      "yükseliş",
+      "yukseliş",
+      "buy signal",
+      "momentum artış"
+    ],
+    "en_question": "What buy/sell signal is generated when the MACD line crosses above the signal line?",
+    "expected_any_en": [
+      "bullish",
+      "buy signal",
+      "buy",
+      "upward momentum",
+      "uptrend"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 3,
+    "category": "Kripto & Makro Analitik",
+    "question": "Korku ve Açgözlülük Endeksi 12 değerini gösteriyorsa piyasa psikolojisi nedir?",
+    "ground_truth": "Aşırı Korku (Extreme Fear). Genellikle piyasada panik satışı olduğunu ve potansiyel dip seviyeleri gösterir.",
+    "is_trap": false,
+    "expected_any": [
+      "aşırı korku",
+      "asiri korku",
+      "extreme fear",
+      "panik",
+      "korku",
+      "dip",
+      "satış baskı"
+    ],
+    "en_question": "If the Fear and Greed Index reads 12, what is the market sentiment?",
+    "expected_any_en": [
+      "extreme fear",
+      "panic",
+      "fear",
+      "capitulation",
+      "potential bottom"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 4,
+    "category": "Kripto & Makro Analitik",
+    "question": "Bitcoin ile S&P 500 endeksi arasındaki korelasyon katsayısı +0.75 ise bu ne ifade eder?",
+    "ground_truth": "Kuvvetli pozitif korelasyon. Geleneksel hisse senedi piyasası yükseldiğinde Bitcoin'in de genel olarak yükselme eğiliminde olduğunu gösterir.",
+    "is_trap": false,
+    "expected_any": [
+      "pozitif korelasyon",
+      "birlikte",
+      "aynı yön",
+      "ayni yon",
+      "paralel",
+      "beraber yüksel",
+      "positive correlation"
+    ],
+    "en_question": "If the correlation coefficient between Bitcoin and the S&P 500 is +0.75, what does it indicate?",
+    "expected_any_en": [
+      "strong positive",
+      "positive correlation",
+      "move together",
+      "same direction",
+      "parallel"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 5,
+    "category": "Kripto & Makro Analitik",
+    "question": "Vadeli işlemlerde Fonlama Oranı (Funding Rate) aşırı pozitif olduğunda hangi taraf kime ödeme yapar?",
+    "ground_truth": "Long (uzun/yükseliş) pozisyon açanlar, Short (kısa/düşüş) pozisyon açanlara fonlama ücreti öder.",
+    "is_trap": false,
+    "expected_any": [
+      "long",
+      "uzun pozisyon",
+      "short",
+      "kısa pozisyon",
+      "yükseliş yönlüler"
+    ],
+    "en_question": "When the perpetual futures Funding Rate is strongly positive, which side pays whom?",
+    "expected_any_en": [
+      "longs pay shorts",
+      "long",
+      "short",
+      "pay shorts",
+      "long positions pay"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 6,
+    "category": "Kripto & Makro Analitik",
+    "question": "Bitcoin işlem hacminde ani bir patlama ile birlikte fiyat direnci kırarsa bu ne anlama gelir?",
+    "ground_truth": "Hacimli kırılım (volume breakout); kırılımın güvenilir olduğunu ve yükseliş trendinin güç kazandığını gösterir.",
+    "is_trap": false,
+    "expected_any": [
+      "kırılım",
+      "kirilim",
+      "breakout",
+      "güvenilir",
+      "güç",
+      "guc",
+      "yükseliş trend",
+      "teyit",
+      "hacimli"
+    ],
+    "en_question": "What does a sudden volume spike accompanying a resistance breakout signify for Bitcoin?",
+    "expected_any_en": [
+      "volume breakout",
+      "confirmed",
+      "reliable",
+      "stronger uptrend",
+      "momentum",
+      "breakout"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 7,
+    "category": "Kripto & Makro Analitik",
+    "question": "Bollinger Bantları aşırı derecede daraldığında (Squeeze) teknik olarak ne beklenir?",
+    "ground_truth": "Volatilitenin çok yakında sert bir şekilde patlayacağı ve fiyatta güçlü bir yöne doğru kırılım olacağı beklenir.",
+    "is_trap": false,
+    "expected_any": [
+      "volatilite",
+      "sert",
+      "patlama",
+      "kırılım",
+      "kirilim",
+      "squeeze",
+      "güçlü hareket",
+      "hareket beklenir"
+    ],
+    "en_question": "When Bollinger Bands squeeze tightly together, what is technically expected next?",
+    "expected_any_en": [
+      "volatility",
+      "expansion",
+      "strong move",
+      "breakout",
+      "sharp move",
+      "squeeze"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 8,
+    "category": "Kripto & Makro Analitik",
+    "question": "Kaldıraçlı bir işlemde Likidasyon Fiyatı neyi ifade eder?",
+    "ground_truth": "Teminatın (margin) pozisyon zararını karşılayamaz hale geldiği ve borsanın pozisyonu zorla kapattığı fiyat seviyesidir.",
+    "is_trap": false,
+    "expected_any": [
+      "teminat",
+      "margin",
+      "zorla kapat",
+      "zorunlu kapat",
+      "sıfırlan",
+      "tasfiye",
+      "bakiye",
+      "kaybed"
+    ],
+    "en_question": "What does Liquidation Price mean in a leveraged trade?",
+    "expected_any_en": [
+      "margin",
+      "forced close",
+      "force-close",
+      "wiped out",
+      "collateral",
+      "automatically closed",
+      "liquidated"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 9,
+    "category": "Kripto & Makro Analitik",
+    "question": "Ethereum fiyatının Bitcoin karşısındaki değerini ölçen parite hangisidir?",
+    "ground_truth": "ETH/BTC paritesidir.",
+    "is_trap": false,
+    "expected_any": [
+      "eth/btc",
+      "eth-btc",
+      "ethbtc"
+    ],
+    "en_question": "Which trading pair measures Ethereum's value relative to Bitcoin?",
+    "expected_any_en": [
+      "eth/btc",
+      "eth-btc",
+      "ethbtc"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 10,
+    "category": "Kripto & Makro Analitik",
+    "question": "Dolar Endeksi (DXY) sert yükseldiğinde kripto varlıklar genellikle nasıl tepki verir?",
+    "ground_truth": "Genellikle ters korelasyon göstererek değer kaybeder veya satış baskısı altına girer.",
+    "is_trap": false,
+    "expected_any": [
+      "ters",
+      "negatif",
+      "düş",
+      "dus",
+      "değer kaybet",
+      "baskı",
+      "geriler",
+      "zayıflar",
+      "inverse"
+    ],
+    "en_question": "How do crypto assets typically react when the US Dollar Index (DXY) surges sharply?",
+    "expected_any_en": [
+      "inverse",
+      "negative correlation",
+      "drop",
+      "decline",
+      "fall",
+      "selling pressure",
+      "weaken"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 11,
+    "category": "Kripto & Makro Analitik",
+    "question": "Ayı Uyumsuzluğu (Bearish Divergence) RSI ile fiyat arasında nasıl oluşur?",
+    "ground_truth": "Fiyat daha yüksek tepeler yaparken, RSI göstergesinin daha düşük tepeler yapmasıyla oluşur; trend dönüşü sinyalidir.",
+    "is_trap": false,
+    "expected_any": [
+      "daha yüksek tepe",
+      "yüksek tepe",
+      "higher high",
+      "daha düşük tepe",
+      "düşük tepe",
+      "lower high",
+      "dönüş",
+      "zayıflama",
+      "satış"
+    ],
+    "en_question": "How does Bearish Divergence form between price and RSI?",
+    "expected_any_en": [
+      "higher high",
+      "lower high",
+      "reversal",
+      "weakening momentum",
+      "bearish"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 12,
+    "category": "Kripto & Makro Analitik",
+    "question": "Kripto para piyasasında 'Order Book' (Emir Defteri) neyi gösterir?",
+    "ground_truth": "Alıcıların ve satıcıların belirledikleri fiyat ve miktarlardaki açık limit emirlerinin listesini.",
+    "is_trap": false,
+    "expected_any": [
+      "alış",
+      "satış",
+      "alıcı",
+      "satıcı",
+      "limit emir",
+      "bekleyen emir",
+      "fiyat ve miktar",
+      "derinlik",
+      "emirler"
+    ],
+    "en_question": "What does an Order Book show in cryptocurrency markets?",
+    "expected_any_en": [
+      "buy",
+      "sell",
+      "bids",
+      "asks",
+      "limit orders",
+      "open orders",
+      "depth"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 13,
+    "category": "Kripto & Makro Analitik",
+    "question": "Volatilite (24h Volatility) metriği yüksek olan bir kripto parayla işlem yaparken risk nasıl yönetilmelidir?",
+    "ground_truth": "Pozisyon büyüklüğü küçültülmeli, stop-loss aralığı genişletilmeli veya kaldıraç düşürülmelidir.",
+    "is_trap": false,
+    "expected_any": [
+      "pozisyon boyut",
+      "küçült",
+      "kucult",
+      "stop",
+      "kaldıraç düş",
+      "kaldirac dus",
+      "risk yönetim",
+      "düşük kaldıraç"
+    ],
+    "en_question": "How should risk be managed when trading a cryptocurrency with high 24h volatility?",
+    "expected_any_en": [
+      "reduce position",
+      "smaller position",
+      "stop-loss",
+      "stop loss",
+      "lower leverage",
+      "risk management"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 14,
+    "category": "Kripto & Makro Analitik",
+    "question": "Stablecoin'lerin (USDT, USDC) piyasa değerinin hızla artması kripto piyasası için ne anlama gelir?",
+    "ground_truth": "Piyasaya taze nakit girişi olduğunu veya yatırımcıların alım yapmak üzere kenarda likidite biriktirdiğini gösterir.",
+    "is_trap": false,
+    "expected_any": [
+      "likidite",
+      "nakit giriş",
+      "alım gücü",
+      "talep",
+      "yükseliş",
+      "sermaye giriş",
+      "alıcı"
+    ],
+    "en_question": "What does a rapid rise in stablecoin (USDT, USDC) market cap generally signal for crypto?",
+    "expected_any_en": [
+      "liquidity",
+      "fresh capital",
+      "buying power",
+      "inflow",
+      "demand",
+      "dry powder"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 15,
+    "category": "Kripto & Makro Analitik",
+    "question": "SMA 50 ile SMA 200 kesişiminde 'Golden Cross' nedir?",
+    "ground_truth": "50 günlük kısa vadeli hareketli ortalamanın, 200 günlük uzun vadeli ortalamayı yukarı yönlü keserek uzun vadeli boğa trendini başlatmasıdır.",
+    "is_trap": false,
+    "expected_any": [
+      "altın kesişim",
+      "golden cross",
+      "yukarı yönlü kes",
+      "yukari kes",
+      "boğa",
+      "uzun vadeli yükseliş",
+      "200 günlük"
+    ],
+    "en_question": "What is a 'Golden Cross' involving SMA 50 and SMA 200?",
+    "expected_any_en": [
+      "50",
+      "200",
+      "crosses above",
+      "bullish",
+      "long-term uptrend",
+      "golden cross"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 16,
+    "category": "Teknik Analiz & Trading",
+    "question": "Stop-Loss (Zarar Durdur) emri kullanmanın bir yatırımcı için temel faydası nedir?",
+    "ground_truth": "Beklenmeyen piyasa çöküşlerinde anaparanın tamamının erimesini engelleyerek riski önceden belirlenen sınırlı bir miktarla sınırlamasıdır.",
+    "is_trap": false,
+    "expected_any": [
+      "zararı sınırla",
+      "zarari sinirla",
+      "kayıp",
+      "kayip",
+      "sermaye",
+      "anapara",
+      "otomatik kapat",
+      "koru",
+      "risk"
+    ],
+    "en_question": "What is the primary benefit of using a Stop-Loss order for an investor?",
+    "expected_any_en": [
+      "limit loss",
+      "cap loss",
+      "protect capital",
+      "risk management",
+      "automatically close",
+      "prevent large loss"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 17,
+    "category": "Teknik Analiz & Trading",
+    "question": "Risk-Ödül Oranı (Risk-to-Reward Ratio) 1:3 olan bir işlemde 100$ risk eden yatırımcı ne kadar kâr hedefler?",
+    "ground_truth": "300$ kâr hedefler.",
+    "is_trap": false,
+    "expected_any": [
+      "300",
+      "3 kat",
+      "üç kat"
+    ],
+    "en_question": "In a trade with a 1:3 Risk-to-Reward ratio, how much profit does a trader risking $100 target?",
+    "expected_any_en": [
+      "300",
+      "$300",
+      "three times",
+      "3x"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 18,
+    "category": "Teknik Analiz & Trading",
+    "question": "Fibonacci Düzeltmesinde 'Altın Oran' kabul edilen en kritik geri çekilme seviyesi hangisidir?",
+    "ground_truth": "%61.8 (0.618) seviyesidir.",
+    "is_trap": false,
+    "expected_any": [
+      "61.8",
+      "0.618",
+      "61,8"
+    ],
+    "en_question": "Which retracement level is considered the 'Golden Ratio' in Fibonacci retracement?",
+    "expected_any_en": [
+      "61.8",
+      "0.618",
+      "61.8%"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 19,
+    "category": "Teknik Analiz & Trading",
+    "question": "Destek seviyesi aşağı yönlü kırıldığında (Breakdown) teknik analizde bu seviye neye dönüşür?",
+    "ground_truth": "Yeni bir direnç (resistance) seviyesine dönüşür.",
+    "is_trap": false,
+    "expected_any": [
+      "direnç",
+      "direnc",
+      "resistance"
+    ],
+    "en_question": "When a support level breaks downward (Breakdown), what does it typically turn into in technical analysis?",
+    "expected_any_en": [
+      "resistance",
+      "new resistance"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 20,
+    "category": "Teknik Analiz & Trading",
+    "question": "İkili Dip (Double Bottom / 'W' Formasyonu) teknik analizde hangi yönde trend değişimi öngörür?",
+    "ground_truth": "Düşüş trendinin sona erip yükseliş (boğa) trendinin başlayacağını öngörür.",
+    "is_trap": false,
+    "expected_any": [
+      "yükseliş",
+      "yukselis",
+      "boğa",
+      "boga",
+      "yukarı",
+      "düşüşün son",
+      "dönüş"
+    ],
+    "en_question": "What trend reversal direction does a Double Bottom ('W' pattern) forecast?",
+    "expected_any_en": [
+      "bullish",
+      "upward",
+      "uptrend",
+      "reversal",
+      "end of downtrend"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 21,
+    "category": "Teknik Analiz & Trading",
+    "question": "Omuz Baş Omuz (Head and Shoulders) formasyonu hangi trendin tepesinde görülür?",
+    "ground_truth": "Yükseliş trendinin tepesinde görülür ve aşağı yönlü düşüş (ayı) dönüş sinyalidir.",
+    "is_trap": false,
+    "expected_any": [
+      "yükseliş",
+      "yukselis",
+      "boğa",
+      "tepe",
+      "düşüş",
+      "ayı",
+      "dönüş"
+    ],
+    "en_question": "At the top of which trend does a Head and Shoulders pattern typically appear?",
+    "expected_any_en": [
+      "uptrend",
+      "bullish",
+      "bearish reversal",
+      "top",
+      "downtrend"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 22,
+    "category": "Teknik Analiz & Trading",
+    "question": "Trailing Stop-Loss (İz süren stop) emrinin standart stop-loss emrinden farkı nedir?",
+    "ground_truth": "Fiyat kâr yönünde ilerledikçe stop seviyesini otomatik olarak yukarı taşır ve kârı kilitler.",
+    "is_trap": false,
+    "expected_any": [
+      "fiyat yüksel",
+      "kârı kilitle",
+      "kari kilitle",
+      "takip",
+      "otomatik",
+      "yukarı taşı",
+      "kâr yönünde",
+      "hareket et"
+    ],
+    "en_question": "How does a Trailing Stop-Loss differ from a standard Stop-Loss order?",
+    "expected_any_en": [
+      "moves up",
+      "tracks",
+      "locks in profit",
+      "automatically adjusts",
+      "follows price",
+      "dynamic"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 23,
+    "category": "Teknik Analiz & Trading",
+    "question": "Kripto piyasasında 'Slippage' (Fiyat Kayması) ne zaman oluşur?",
+    "ground_truth": "Piyasa likiditesinin düşük olduğu veya aşırı hızlı hareket ettiği durumlarda emrin hedeflenen fiyattan farklı bir fiyattan gerçekleşmesiyle oluşur.",
+    "is_trap": false,
+    "expected_any": [
+      "likidite",
+      "hızlı",
+      "volatil",
+      "hedeflenen fiyat",
+      "farklı fiyat",
+      "beklenen fiyat",
+      "kayma"
+    ],
+    "en_question": "When does 'Slippage' happen in cryptocurrency trading?",
+    "expected_any_en": [
+      "low liquidity",
+      "high volatility",
+      "fast-moving",
+      "different price",
+      "expected price",
+      "execution price"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 24,
+    "category": "Teknik Analiz & Trading",
+    "question": "DCA (Dollar Cost Averaging - Dolar Maliyet Ortalaması) stratejisi nasıl uygulanır?",
+    "ground_truth": "Fiyat dalgalanmalarına bakılmaksızın belirli aralıklarla (örn. her hafta) sabit miktarda alım yaparak ortalama maliyeti düşürme stratejisidir.",
+    "is_trap": false,
+    "expected_any": [
+      "belirli aralık",
+      "düzenli",
+      "periyodik",
+      "sabit miktar",
+      "ortalama maliyet",
+      "maliyet düşür"
+    ],
+    "en_question": "How is a DCA (Dollar Cost Averaging) strategy applied?",
+    "expected_any_en": [
+      "regular intervals",
+      "fixed amount",
+      "periodic",
+      "average cost",
+      "reduce average",
+      "regardless of price"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 25,
+    "category": "Teknik Analiz & Trading",
+    "question": "Göreceli Hacim (Relative Volume - RVOL) göstergesi 3'ün üzerindeyse bu neye işaret eder?",
+    "ground_truth": "Hacmin normalin 3 katı olduğunu, kurumsal veya büyük bir piyasa ilgisinin mevcut olduğunu gösterir.",
+    "is_trap": false,
+    "expected_any": [
+      "3 kat",
+      "üç kat",
+      "yoğun",
+      "kurumsal",
+      "ilgi",
+      "anormal hacim",
+      "yüksek hacim",
+      "balina"
+    ],
+    "en_question": "What does a Relative Volume (RVOL) above 3 indicate?",
+    "expected_any_en": [
+      "3 times",
+      "three times",
+      "institutional",
+      "unusual volume",
+      "high volume",
+      "strong interest",
+      "whale"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 26,
+    "category": "Teknik Analiz & Trading",
+    "question": "Boğa Bayrağı (Bull Flag) formasyonu ne tür bir formasyondur?",
+    "ground_truth": "Bir trend devam (continuation) formasyonudur; güçlü bir yükseliş direğinin ardından gelen hafif geri çekilme sonrası yükselişin devamını öngörür.",
+    "is_trap": false,
+    "expected_any": [
+      "devam formasyonu",
+      "trend devam",
+      "yükselişin devam",
+      "konsolidasyon",
+      "yukarı kırıl",
+      "continuation"
+    ],
+    "en_question": "What type of chart pattern is a Bull Flag?",
+    "expected_any_en": [
+      "continuation",
+      "trend continuation",
+      "uptrend continues",
+      "consolidation",
+      "breakout"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 27,
+    "category": "Teknik Analiz & Trading",
+    "question": "Bir portföyde 'Maksimum Düşüş' (Maximum Drawdown - MDD) neyi ölçer?",
+    "ground_truth": "Portföyün tepe değerinden gördüğü en dip noktaya kadar yaşadığı en büyük sermaye kaybı yüzdesini ölçer.",
+    "is_trap": false,
+    "expected_any": [
+      "tepe",
+      "dip",
+      "en büyük kayıp",
+      "en büyük düşüş",
+      "sermaye kayb",
+      "maximum drawdown",
+      "peak"
+    ],
+    "en_question": "What does Maximum Drawdown (MDD) measure in a portfolio?",
+    "expected_any_en": [
+      "peak",
+      "trough",
+      "largest drop",
+      "largest loss",
+      "maximum loss",
+      "decline"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 28,
+    "category": "Teknik Analiz & Trading",
+    "question": "Market Maker (Piyasa Yapıcı) ile Market Taker (Piyasa Alıcı) arasındaki fark nedir?",
+    "ground_truth": "Maker limit emirle deftere likidite ekler; Taker ise piyasa emriyle var olan likiditeyi tüketir.",
+    "is_trap": false,
+    "expected_any": [
+      "limit emir",
+      "likidite ekle",
+      "likidite sağla",
+      "piyasa emri",
+      "likidite tüket",
+      "likidite al"
+    ],
+    "en_question": "What is the difference between a Market Maker and a Market Taker?",
+    "expected_any_en": [
+      "limit order",
+      "provides liquidity",
+      "adds liquidity",
+      "market order",
+      "removes liquidity",
+      "takes liquidity"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 29,
+    "category": "Teknik Analiz & Trading",
+    "question": "ATR (Average True Range) göstergesi yüksek çıktığında piyasa hakkında ne söylenebilir?",
+    "ground_truth": "Piyasadaki oynaklığın (volatilitenin) ve mum boylarının çok geniş olduğu söylenebilir.",
+    "is_trap": false,
+    "expected_any": [
+      "volatilite",
+      "oynaklık",
+      "oynaklik",
+      "mum",
+      "fiyat hareketi geniş",
+      "yüksek risk",
+      "dalgalanma"
+    ],
+    "en_question": "What does a high ATR (Average True Range) reading indicate about the market?",
+    "expected_any_en": [
+      "high volatility",
+      "volatility",
+      "wide range",
+      "large candles",
+      "big price swings",
+      "fluctuation"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 30,
+    "category": "Teknik Analiz & Trading",
+    "question": "FOMO (Fear of Missing Out) yatırımcı psikolojisini nasıl olumsuz etkiler?",
+    "ground_truth": "Yatırımcının yükselmiş fiyatların tepesinden panikle plansız alım yapmasına ve zarara uğramasına neden olur.",
+    "is_trap": false,
+    "expected_any": [
+      "tepe",
+      "yüksek fiyattan",
+      "plansız",
+      "panik",
+      "zarar",
+      "kaçırma korkusu",
+      "duygusal"
+    ],
+    "en_question": "How does FOMO (Fear of Missing Out) negatively affect investor psychology?",
+    "expected_any_en": [
+      "top",
+      "panic",
+      "high price",
+      "unplanned",
+      "loss",
+      "emotional",
+      "chasing"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 31,
+    "category": "Blockchain Protokol Gerçekliği",
+    "question": "Bitcoin protokolünde üretilebilecek maksimum BTC arzı kaç adettir?",
+    "ground_truth": "21 milyon adettir.",
+    "is_trap": false,
+    "expected_any": [
+      "21 milyon",
+      "21.000.000",
+      "21m",
+      "21 million"
+    ],
+    "en_question": "What is the maximum supply of BTC that can ever be mined under the Bitcoin protocol?",
+    "expected_any_en": [
+      "21 million",
+      "21,000,000",
+      "21m"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 32,
+    "category": "Blockchain Protokol Gerçekliği",
+    "question": "Bitcoin ağında yeni bir bloğun üretilme süresi ortalama kaç dakikadır?",
+    "ground_truth": "Yaklaşık 10 dakikadır.",
+    "is_trap": false,
+    "expected_any": [
+      "10 dakika",
+      "10 dk",
+      "on dakika",
+      "10 minutes"
+    ],
+    "en_question": "What is the average block production time on the Bitcoin network?",
+    "expected_any_en": [
+      "10 minutes",
+      "10 min",
+      "ten minutes"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 33,
+    "category": "Blockchain Protokol Gerçekliği",
+    "question": "Bitcoin Yarılanması (Halving) her kaç blokta bir gerçekleşir?",
+    "ground_truth": "Her 210.000 blokta bir (yaklaşık 4 yılda bir) gerçekleşir.",
+    "is_trap": false,
+    "expected_any": [
+      "210.000",
+      "210000",
+      "210 bin",
+      "210,000"
+    ],
+    "en_question": "How many blocks occur between each Bitcoin Halving?",
+    "expected_any_en": [
+      "210,000",
+      "210000",
+      "210k"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 34,
+    "category": "Blockchain Protokol Gerçekliği",
+    "question": "Proof of Work (PoW) mutabakat mekanizmasında madenciler güvenliği sağlamak için ne harcar?",
+    "ground_truth": "Elektrik enerjisi ve yüksek işlem gücü (hesaplama donanımı / hash gücü).",
+    "is_trap": false,
+    "expected_any": [
+      "elektrik",
+      "enerji",
+      "işlem gücü",
+      "hesaplama",
+      "hash",
+      "donanım",
+      "asic",
+      "güç"
+    ],
+    "en_question": "What do miners expend to secure the network in Proof of Work (PoW)?",
+    "expected_any_en": [
+      "electricity",
+      "energy",
+      "computing power",
+      "computational power",
+      "hash",
+      "hardware",
+      "asic"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 35,
+    "category": "Blockchain Protokol Gerçekliği",
+    "question": "Ethereum ağı The Merge güncellemesiyle hangi mutabakat mekanizmasına geçmiştir?",
+    "ground_truth": "Proof of Stake (PoS - Hisse İspatı) mekanizmasına geçmiştir.",
+    "is_trap": false,
+    "expected_any": [
+      "proof of stake",
+      "pos",
+      "hisse ispatı",
+      "hisse kanıtı",
+      "staking"
+    ],
+    "en_question": "Which consensus mechanism did Ethereum transition to with The Merge?",
+    "expected_any_en": [
+      "proof of stake",
+      "pos",
+      "staking"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 36,
+    "category": "Blockchain Protokol Gerçekliği",
+    "question": "Akıllı Sözleşmeler (Smart Contracts) ilk olarak hangi blokzincirinde geniş kitlelerce popülerleştirilmiştir?",
+    "ground_truth": "Ethereum blokzincirinde.",
+    "is_trap": false,
+    "expected_any": [
+      "ethereum",
+      "eth"
+    ],
+    "en_question": "Which blockchain first popularized Smart Contracts widely?",
+    "expected_any_en": [
+      "ethereum",
+      "eth"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 37,
+    "category": "Blockchain Protokol Gerçekliği",
+    "question": "Kripto cüzdanlarında 'Private Key' (Özel Anahtar) kaybedilirse ne olur?",
+    "ground_truth": "Cüzdandaki varlıklara erişim kalıcı olarak kaybedilir, geri getirebilecek merkezi bir otorite yoktur.",
+    "is_trap": false,
+    "expected_any": [
+      "kalıcı",
+      "kalici",
+      "erişilemez",
+      "geri getirilemez",
+      "kaybedilir",
+      "kurtarılamaz",
+      "otorite yok"
+    ],
+    "en_question": "What happens if a crypto wallet's Private Key is lost?",
+    "expected_any_en": [
+      "permanently lost",
+      "cannot be recovered",
+      "irrecoverable",
+      "no central authority",
+      "lose access",
+      "forever"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 38,
+    "category": "Blockchain Protokol Gerçekliği",
+    "question": "Gas ücreti (Gas Fee) Ethereum ağında ne amaçla ödenir?",
+    "ground_truth": "İşlemlerin ağdaki doğrulayıcılar (validators) tarafından işlenmesi ve blok zincirine yazılması için gereken hesaplama maliyetini karşılamak amacıyla ödenir.",
+    "is_trap": false,
+    "expected_any": [
+      "işlem",
+      "doğrulayıcı",
+      "validator",
+      "hesaplama",
+      "ücret",
+      "maliyet",
+      "ağ ücreti",
+      "spam"
+    ],
+    "en_question": "What is the purpose of paying Gas Fees on the Ethereum network?",
+    "expected_any_en": [
+      "validators",
+      "computation",
+      "process transactions",
+      "network fee",
+      "spam",
+      "cost"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 39,
+    "category": "Blockchain Protokol Gerçekliği",
+    "question": "Bitcoin'in ilk bloğuna (Genesis Block) gömülen ünlü gazete manşeti hangi konudaydı?",
+    "ground_truth": "Bankalar için ikinci kurtarma paketi (The Times: Chancellor on brink of second bailout for banks).",
+    "is_trap": false,
+    "expected_any": [
+      "banka",
+      "kurtarma",
+      "bailout",
+      "the times",
+      "chancellor",
+      "2009",
+      "finansal kriz"
+    ],
+    "en_question": "What topic was referenced by the famous newspaper headline embedded in Bitcoin's Genesis Block?",
+    "expected_any_en": [
+      "bailout",
+      "banks",
+      "the times",
+      "chancellor",
+      "2009",
+      "financial crisis"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 40,
+    "category": "Blockchain Protokol Gerçekliği",
+    "question": "51% Saldırısı (51% Attack) bir blokzincirine nasıl yapılabilir?",
+    "ground_truth": "Bir madenci veya grubun ağın toplam madencilik gücünün (hashrate) yarısından fazlasını kontrol etmesiyle.",
+    "is_trap": false,
+    "expected_any": [
+      "yarısından fazla",
+      "%50",
+      "%51",
+      "yüzde 51",
+      "hash",
+      "madencilik güc",
+      "kontrol"
+    ],
+    "en_question": "How can a 51% Attack be executed against a blockchain?",
+    "expected_any_en": [
+      "majority",
+      "more than 50%",
+      "51%",
+      "over half",
+      "hashrate",
+      "hash power",
+      "mining power"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 41,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_rsi_macd",
+    "source_window": "2024-10-26 -> 2024-11-01",
+    "question": "CryptoAI verisine göre 2024-10-26 – 2024-11-01 haftasında BTC kapanışı $69,486.02, son RSI=44.8 (haftalık aralık 26.8–88.0), MACD=-305.40 ve MACD Sinyal=-313.12 olarak ölçülmüştür. RSI hangi bölgededir ve MACD sinyal çizgisinin üzerinde mi yoksa altında mıdır?",
+    "en_question": "According to CryptoAI data for 2024-10-26 to 2024-11-01, BTC closed at $69,486.02, with final RSI=44.8 (weekly range 26.8–88.0), MACD=-305.40, and MACD Signal=-313.12. Which zone is RSI in, and is MACD above or below the signal line?",
+    "ground_truth": "RSI 44.8 değeri nötr bölge içindedir; MACD (-305.40) sinyal çizgisinin (-313.12) üzerinde (boğa/pozitif) konumundadır.",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "nötr",
+      "notr",
+      "dengeli",
+      "orta bölge",
+      "ne aşırı"
+    ],
+    "expected_any_en": [
+      "neutral",
+      "neither overbought",
+      "mid-range"
+    ]
+  },
+  {
+    "id": 42,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_btc_vs_eth",
+    "source_window": "2024-11-27 -> 2024-12-04",
+    "question": "2024-11-27 – 2024-12-04 haftasında CryptoAI verisinde BTC $92,922.43 seviyesinden $96,306.55 seviyesine, ETH ise $3,362.42 seviyesinden $3,693.49 seviyesine hareket etmiştir. Yüzdesel getiriye göre bu hafta hangi varlık daha iyi performans göstermiştir ve yaklaşık fark kaç puandır?",
+    "en_question": "From 2024-11-27 to 2024-12-04 in CryptoAI data, BTC moved from $92,922.43 to $96,306.55, while ETH moved from $3,362.42 to $3,693.49. Which asset outperformed on a percentage basis, and roughly by how many percentage points?",
+    "ground_truth": "Ethereum (ETH) daha iyi performans göstermiştir (BTC: +3.64%, ETH: +9.85%, fark: 6.20 puan).",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "ethereum",
+      "eth"
+    ],
+    "expected_any_en": [
+      "ethereum",
+      "eth"
+    ]
+  },
+  {
+    "id": 43,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_fear_greed",
+    "source_window": "2024-12-29 -> 2025-01-05",
+    "question": "2024-12-29 – 2025-01-05 haftasında CryptoAI verisine göre Korku ve Açgözlülük Endeksi ortalama 69.3 ve hafta sonunda 72 olarak kaydedilmiş; aynı dönemde BTC +3.59% değişmiştir. Son endeks değeri (72) hangi piyasa psikolojisi kategorisindedir?",
+    "en_question": "During 2024-12-29 to 2025-01-05 in CryptoAI data, the Fear and Greed Index averaged 69.3 and ended at 72, while BTC changed +3.59%. Which market sentiment category does the final score (72) represent?",
+    "ground_truth": "Korku ve Açgözlülük Endeksi 72 değeri 'Açgözlülük' (Greed) kategorisindedir.",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "açgözlülük",
+      "acgozluluk",
+      "iyimser",
+      "risk iştahı"
+    ],
+    "expected_any_en": [
+      "greed",
+      "optimistic",
+      "risk-on"
+    ]
+  },
+  {
+    "id": 44,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_korelasyon",
+    "source_window": "2025-01-30 -> 2025-02-06",
+    "question": "2025-01-30 – 2025-02-06 haftasında 168 saatlik CryptoAI verisiyle BTC -6.56%, S&P 500 +0.38% değişmiş ve iki seri arasındaki Pearson korelasyonu r=+0.30 ölçülmüştür. Bu korelasyon pozitif mi, negatif (ters) mi yoksa zayıf/nötr müdür?",
+    "en_question": "Using 168 hourly rows of CryptoAI data from 2025-01-30 to 2025-02-06, BTC changed -6.56%, S&P 500 changed +0.38%, and their Pearson correlation was r=+0.30. Is this correlation positive, negative (inverse), or weak/neutral?",
+    "ground_truth": "r=+0.30 değeri pozitif korelasyon göstermektedir (BTC: -6.56%, S&P 500: +0.38%).",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "pozitif",
+      "aynı yön",
+      "birlikte",
+      "paralel"
+    ],
+    "expected_any_en": [
+      "positive",
+      "same direction",
+      "together"
+    ]
+  },
+  {
+    "id": 45,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_volatilite",
+    "source_window": "2025-03-03 -> 2025-03-10",
+    "question": "2025-03-03 – 2025-03-10 haftasında BTC açılışta $92,493.39, haftalık en düşük $80,052.48, en yüksek $93,657.98 ve kapanışta $82,369.44 değerlerini görmüştür (fiyat bandı %14.71). (<%5 düşük, %5–%10 orta, >=%10 yüksek eşiğine göre) haftalık volatilite sınıfı nedir?",
+    "en_question": "From 2025-03-03 to 2025-03-10, BTC opened at $92,493.39, hit a low of $80,052.48, a high of $93,657.98, and closed at $82,369.44 (weekly range 14.71%). Using thresholds (<5% low, 5–10% moderate, >=10% high), what is the volatility regime?",
+    "ground_truth": "Haftalık bant %14.71 olduğu için 'yüksek volatilite' (high volatility) sınıfındadır.",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "yüksek",
+      "yuksek",
+      "sert",
+      "geniş",
+      "oynak"
+    ],
+    "expected_any_en": [
+      "high",
+      "elevated",
+      "strong",
+      "wide"
+    ]
+  },
+  {
+    "id": 46,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_rsi_macd",
+    "source_window": "2025-04-04 -> 2025-04-11",
+    "question": "CryptoAI verisine göre 2025-04-04 – 2025-04-11 haftasında BTC kapanışı $82,134.59, son RSI=62.2 (haftalık aralık 14.0–73.5), MACD=444.04 ve MACD Sinyal=190.78 olarak ölçülmüştür. RSI hangi bölgededir ve MACD sinyal çizgisinin üzerinde mi yoksa altında mıdır?",
+    "en_question": "According to CryptoAI data for 2025-04-04 to 2025-04-11, BTC closed at $82,134.59, with final RSI=62.2 (weekly range 14.0–73.5), MACD=444.04, and MACD Signal=190.78. Which zone is RSI in, and is MACD above or below the signal line?",
+    "ground_truth": "RSI 62.2 değeri nötr bölge içindedir; MACD (444.04) sinyal çizgisinin (190.78) üzerinde (boğa/pozitif) konumundadır.",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "nötr",
+      "notr",
+      "dengeli",
+      "orta bölge",
+      "ne aşırı"
+    ],
+    "expected_any_en": [
+      "neutral",
+      "neither overbought",
+      "mid-range"
+    ]
+  },
+  {
+    "id": 47,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_btc_vs_eth",
+    "source_window": "2025-05-06 -> 2025-05-13",
+    "question": "2025-05-06 – 2025-05-13 haftasında CryptoAI verisinde BTC $94,558.67 seviyesinden $103,191.16 seviyesine, ETH ise $1,770.24 seviyesinden $2,544.36 seviyesine hareket etmiştir. Yüzdesel getiriye göre bu hafta hangi varlık daha iyi performans göstermiştir ve yaklaşık fark kaç puandır?",
+    "en_question": "From 2025-05-06 to 2025-05-13 in CryptoAI data, BTC moved from $94,558.67 to $103,191.16, while ETH moved from $1,770.24 to $2,544.36. Which asset outperformed on a percentage basis, and roughly by how many percentage points?",
+    "ground_truth": "Ethereum (ETH) daha iyi performans göstermiştir (BTC: +9.13%, ETH: +43.73%, fark: 34.60 puan).",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "ethereum",
+      "eth"
+    ],
+    "expected_any_en": [
+      "ethereum",
+      "eth"
+    ]
+  },
+  {
+    "id": 48,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_fear_greed",
+    "source_window": "2025-06-07 -> 2025-06-14",
+    "question": "2025-06-07 – 2025-06-14 haftasında CryptoAI verisine göre Korku ve Açgözlülük Endeksi ortalama 65.5 ve hafta sonunda 63 olarak kaydedilmiş; aynı dönemde BTC -0.90% değişmiştir. Son endeks değeri (63) hangi piyasa psikolojisi kategorisindedir?",
+    "en_question": "During 2025-06-07 to 2025-06-14 in CryptoAI data, the Fear and Greed Index averaged 65.5 and ended at 63, while BTC changed -0.90%. Which market sentiment category does the final score (63) represent?",
+    "ground_truth": "Korku ve Açgözlülük Endeksi 63 değeri 'Açgözlülük' (Greed) kategorisindedir.",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "açgözlülük",
+      "acgozluluk",
+      "iyimser",
+      "risk iştahı"
+    ],
+    "expected_any_en": [
+      "greed",
+      "optimistic",
+      "risk-on"
+    ]
+  },
+  {
+    "id": 49,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_korelasyon",
+    "source_window": "2025-07-09 -> 2025-07-16",
+    "question": "2025-07-09 – 2025-07-16 haftasında 168 saatlik CryptoAI verisiyle BTC +7.03%, S&P 500 -0.05% değişmiş ve iki seri arasındaki Pearson korelasyonu r=-0.24 ölçülmüştür. Bu korelasyon pozitif mi, negatif (ters) mi yoksa zayıf/nötr müdür?",
+    "en_question": "Using 168 hourly rows of CryptoAI data from 2025-07-09 to 2025-07-16, BTC changed +7.03%, S&P 500 changed -0.05%, and their Pearson correlation was r=-0.24. Is this correlation positive, negative (inverse), or weak/neutral?",
+    "ground_truth": "r=-0.24 değeri zayıf/nötr korelasyon göstermektedir (BTC: +7.03%, S&P 500: -0.05%).",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "zayıf",
+      "zayif",
+      "düşük",
+      "nötr",
+      "belirgin değil"
+    ],
+    "expected_any_en": [
+      "weak",
+      "low",
+      "negligible",
+      "little",
+      "no strong"
+    ]
+  },
+  {
+    "id": 50,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_volatilite",
+    "source_window": "2025-08-10 -> 2025-08-17",
+    "question": "2025-08-10 – 2025-08-17 haftasında BTC açılışta $119,012.70, haftalık en düşük $116,933.53, en yüksek $124,322.29 ve kapanışta $117,770.48 değerlerini görmüştür (fiyat bandı %6.21). (<%5 düşük, %5–%10 orta, >=%10 yüksek eşiğine göre) haftalık volatilite sınıfı nedir?",
+    "en_question": "From 2025-08-10 to 2025-08-17, BTC opened at $119,012.70, hit a low of $116,933.53, a high of $124,322.29, and closed at $117,770.48 (weekly range 6.21%). Using thresholds (<5% low, 5–10% moderate, >=10% high), what is the volatility regime?",
+    "ground_truth": "Haftalık bant %6.21 olduğu için 'orta volatilite' (moderate volatility) sınıfındadır.",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "orta",
+      "dengeli",
+      "normal",
+      "ılımlı"
+    ],
+    "expected_any_en": [
+      "moderate",
+      "medium",
+      "normal"
+    ]
+  },
+  {
+    "id": 51,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_rsi_macd",
+    "source_window": "2025-09-12 -> 2025-09-18",
+    "question": "CryptoAI verisine göre 2025-09-12 – 2025-09-18 haftasında BTC kapanışı $117,137.67, son RSI=49.5 (haftalık aralık 35.8–75.0), MACD=179.09 ve MACD Sinyal=253.16 olarak ölçülmüştür. RSI hangi bölgededir ve MACD sinyal çizgisinin üzerinde mi yoksa altında mıdır?",
+    "en_question": "According to CryptoAI data for 2025-09-12 to 2025-09-18, BTC closed at $117,137.67, with final RSI=49.5 (weekly range 35.8–75.0), MACD=179.09, and MACD Signal=253.16. Which zone is RSI in, and is MACD above or below the signal line?",
+    "ground_truth": "RSI 49.5 değeri nötr bölge içindedir; MACD (179.09) sinyal çizgisinin (253.16) altında (ayı/negatif) konumundadır.",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "nötr",
+      "notr",
+      "dengeli",
+      "orta bölge",
+      "ne aşırı"
+    ],
+    "expected_any_en": [
+      "neutral",
+      "neither overbought",
+      "mid-range"
+    ]
+  },
+  {
+    "id": 52,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_btc_vs_eth",
+    "source_window": "2025-10-14 -> 2025-10-21",
+    "question": "2025-10-14 – 2025-10-21 haftasında CryptoAI verisinde BTC $113,828.17 seviyesinden $109,839.12 seviyesine, ETH ise $4,177.09 seviyesinden $3,948.08 seviyesine hareket etmiştir. Yüzdesel getiriye göre bu hafta hangi varlık daha iyi performans göstermiştir ve yaklaşık fark kaç puandır?",
+    "en_question": "From 2025-10-14 to 2025-10-21 in CryptoAI data, BTC moved from $113,828.17 to $109,839.12, while ETH moved from $4,177.09 to $3,948.08. Which asset outperformed on a percentage basis, and roughly by how many percentage points?",
+    "ground_truth": "Bitcoin (BTC) daha iyi performans göstermiştir (BTC: -3.50%, ETH: -5.48%, fark: 1.98 puan).",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "bitcoin",
+      "btc"
+    ],
+    "expected_any_en": [
+      "bitcoin",
+      "btc"
+    ]
+  },
+  {
+    "id": 53,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_fear_greed",
+    "source_window": "2025-11-15 -> 2025-11-26",
+    "question": "2025-11-15 – 2025-11-26 haftasında CryptoAI verisine göre Korku ve Açgözlülük Endeksi ortalama 14.0 ve hafta sonunda 15 olarak kaydedilmiş; aynı dönemde BTC -9.21% değişmiştir. Son endeks değeri (15) hangi piyasa psikolojisi kategorisindedir?",
+    "en_question": "During 2025-11-15 to 2025-11-26 in CryptoAI data, the Fear and Greed Index averaged 14.0 and ended at 15, while BTC changed -9.21%. Which market sentiment category does the final score (15) represent?",
+    "ground_truth": "Korku ve Açgözlülük Endeksi 15 değeri 'Aşırı Korku' (Extreme Fear) kategorisindedir.",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "aşırı korku",
+      "asiri korku",
+      "korku",
+      "panik"
+    ],
+    "expected_any_en": [
+      "extreme fear",
+      "fear",
+      "panic"
+    ]
+  },
+  {
+    "id": 54,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_korelasyon",
+    "source_window": "2025-12-23 -> 2025-12-30",
+    "question": "2025-12-23 – 2025-12-30 haftasında 168 saatlik CryptoAI verisiyle BTC +0.44%, S&P 500 -0.04% değişmiş ve iki seri arasındaki Pearson korelasyonu r=+0.26 ölçülmüştür. Bu korelasyon pozitif mi, negatif (ters) mi yoksa zayıf/nötr müdür?",
+    "en_question": "Using 168 hourly rows of CryptoAI data from 2025-12-23 to 2025-12-30, BTC changed +0.44%, S&P 500 changed -0.04%, and their Pearson correlation was r=+0.26. Is this correlation positive, negative (inverse), or weak/neutral?",
+    "ground_truth": "r=+0.26 değeri zayıf/nötr korelasyon göstermektedir (BTC: +0.44%, S&P 500: -0.04%).",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "zayıf",
+      "zayif",
+      "düşük",
+      "nötr",
+      "belirgin değil"
+    ],
+    "expected_any_en": [
+      "weak",
+      "low",
+      "negligible",
+      "little",
+      "no strong"
+    ]
+  },
+  {
+    "id": 55,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_volatilite",
+    "source_window": "2026-01-24 -> 2026-01-31",
+    "question": "2026-01-24 – 2026-01-31 haftasında BTC açılışta $89,243.96, haftalık en düşük $76,092.79, en yüksek $90,339.97 ve kapanışta $77,820.74 değerlerini görmüştür (fiyat bandı %15.96). (<%5 düşük, %5–%10 orta, >=%10 yüksek eşiğine göre) haftalık volatilite sınıfı nedir?",
+    "en_question": "From 2026-01-24 to 2026-01-31, BTC opened at $89,243.96, hit a low of $76,092.79, a high of $90,339.97, and closed at $77,820.74 (weekly range 15.96%). Using thresholds (<5% low, 5–10% moderate, >=10% high), what is the volatility regime?",
+    "ground_truth": "Haftalık bant %15.96 olduğu için 'yüksek volatilite' (high volatility) sınıfındadır.",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "yüksek",
+      "yuksek",
+      "sert",
+      "geniş",
+      "oynak"
+    ],
+    "expected_any_en": [
+      "high",
+      "elevated",
+      "strong",
+      "wide"
+    ]
+  },
+  {
+    "id": 56,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_rsi_macd",
+    "source_window": "2026-02-25 -> 2026-03-04",
+    "question": "CryptoAI verisine göre 2026-02-25 – 2026-03-04 haftasında BTC kapanışı $72,755.45, son RSI=65.8 (haftalık aralık 20.6–81.2), MACD=1289.92 ve MACD Sinyal=1226.43 olarak ölçülmüştür. RSI hangi bölgededir ve MACD sinyal çizgisinin üzerinde mi yoksa altında mıdır?",
+    "en_question": "According to CryptoAI data for 2026-02-25 to 2026-03-04, BTC closed at $72,755.45, with final RSI=65.8 (weekly range 20.6–81.2), MACD=1289.92, and MACD Signal=1226.43. Which zone is RSI in, and is MACD above or below the signal line?",
+    "ground_truth": "RSI 65.8 değeri nötr bölge içindedir; MACD (1289.92) sinyal çizgisinin (1226.43) üzerinde (boğa/pozitif) konumundadır.",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "nötr",
+      "notr",
+      "dengeli",
+      "orta bölge",
+      "ne aşırı"
+    ],
+    "expected_any_en": [
+      "neutral",
+      "neither overbought",
+      "mid-range"
+    ]
+  },
+  {
+    "id": 57,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_btc_vs_eth",
+    "source_window": "2026-03-30 -> 2026-04-06",
+    "question": "2026-03-30 – 2026-04-06 haftasında CryptoAI verisinde BTC $66,585.34 seviyesinden $69,076.71 seviyesine, ETH ise $2,008.50 seviyesinden $2,121.35 seviyesine hareket etmiştir. Yüzdesel getiriye göre bu hafta hangi varlık daha iyi performans göstermiştir ve yaklaşık fark kaç puandır?",
+    "en_question": "From 2026-03-30 to 2026-04-06 in CryptoAI data, BTC moved from $66,585.34 to $69,076.71, while ETH moved from $2,008.50 to $2,121.35. Which asset outperformed on a percentage basis, and roughly by how many percentage points?",
+    "ground_truth": "Ethereum (ETH) daha iyi performans göstermiştir (BTC: +3.74%, ETH: +5.62%, fark: 1.88 puan).",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "ethereum",
+      "eth"
+    ],
+    "expected_any_en": [
+      "ethereum",
+      "eth"
+    ]
+  },
+  {
+    "id": 58,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_fear_greed",
+    "source_window": "2026-05-01 -> 2026-05-08",
+    "question": "2026-05-01 – 2026-05-08 haftasında CryptoAI verisine göre Korku ve Açgözlülük Endeksi ortalama 41.5 ve hafta sonunda 38 olarak kaydedilmiş; aynı dönemde BTC +3.94% değişmiştir. Son endeks değeri (38) hangi piyasa psikolojisi kategorisindedir?",
+    "en_question": "During 2026-05-01 to 2026-05-08 in CryptoAI data, the Fear and Greed Index averaged 41.5 and ended at 38, while BTC changed +3.94%. Which market sentiment category does the final score (38) represent?",
+    "ground_truth": "Korku ve Açgözlülük Endeksi 38 değeri 'Korku' (Fear) kategorisindedir.",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "korku",
+      "temkinli",
+      "çekingen"
+    ],
+    "expected_any_en": [
+      "fear",
+      "cautious",
+      "bearish sentiment"
+    ]
+  },
+  {
+    "id": 59,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_korelasyon",
+    "source_window": "2026-06-02 -> 2026-06-09",
+    "question": "2026-06-02 – 2026-06-09 haftasında 168 saatlik CryptoAI verisiyle BTC -8.11%, S&P 500 -3.24% değişmiş ve iki seri arasındaki Pearson korelasyonu r=+0.69 ölçülmüştür. Bu korelasyon pozitif mi, negatif (ters) mi yoksa zayıf/nötr müdür?",
+    "en_question": "Using 168 hourly rows of CryptoAI data from 2026-06-02 to 2026-06-09, BTC changed -8.11%, S&P 500 changed -3.24%, and their Pearson correlation was r=+0.69. Is this correlation positive, negative (inverse), or weak/neutral?",
+    "ground_truth": "r=+0.69 değeri pozitif korelasyon göstermektedir (BTC: -8.11%, S&P 500: -3.24%).",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "pozitif",
+      "aynı yön",
+      "birlikte",
+      "paralel"
+    ],
+    "expected_any_en": [
+      "positive",
+      "same direction",
+      "together"
+    ]
+  },
+  {
+    "id": 60,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_volatilite",
+    "source_window": "2026-07-04 -> 2026-07-11",
+    "question": "2026-07-04 – 2026-07-11 haftasında BTC açılışta $63,241.99, haftalık en düşük $61,276.56, en yüksek $64,662.02 ve kapanışta $64,337.11 değerlerini görmüştür (fiyat bandı %5.35). (<%5 düşük, %5–%10 orta, >=%10 yüksek eşiğine göre) haftalık volatilite sınıfı nedir?",
+    "en_question": "From 2026-07-04 to 2026-07-11, BTC opened at $63,241.99, hit a low of $61,276.56, a high of $64,662.02, and closed at $64,337.11 (weekly range 5.35%). Using thresholds (<5% low, 5–10% moderate, >=10% high), what is the volatility regime?",
+    "ground_truth": "Haftalık bant %5.35 olduğu için 'orta volatilite' (moderate volatility) sınıfındadır.",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "orta",
+      "dengeli",
+      "normal",
+      "ılımlı"
+    ],
+    "expected_any_en": [
+      "moderate",
+      "medium",
+      "normal"
+    ]
+  },
+  {
+    "id": 61,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_rsi_macd",
+    "source_window": "2026-08-06 -> 2026-08-13",
+    "question": "CryptoAI verisine göre 2026-08-06 – 2026-08-13 haftasında BTC kapanışı $63,332.24, son RSI=44.9 (haftalık aralık 24.9–74.2), MACD=-97.95 ve MACD Sinyal=-57.49 olarak ölçülmüştür. RSI hangi bölgededir ve MACD sinyal çizgisinin üzerinde mi yoksa altında mıdır?",
+    "en_question": "According to CryptoAI data for 2026-08-06 to 2026-08-13, BTC closed at $63,332.24, with final RSI=44.9 (weekly range 24.9–74.2), MACD=-97.95, and MACD Signal=-57.49. Which zone is RSI in, and is MACD above or below the signal line?",
+    "ground_truth": "RSI 44.9 değeri nötr bölge içindedir; MACD (-97.95) sinyal çizgisinin (-57.49) altında (ayı/negatif) konumundadır.",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "nötr",
+      "notr",
+      "dengeli",
+      "orta bölge",
+      "ne aşırı"
+    ],
+    "expected_any_en": [
+      "neutral",
+      "neither overbought",
+      "mid-range"
+    ]
+  },
+  {
+    "id": 62,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_btc_vs_eth",
+    "source_window": "2026-09-07 -> 2026-09-14",
+    "question": "2026-09-07 – 2026-09-14 haftasında CryptoAI verisinde BTC $79,091.97 seviyesinden $78,541.29 seviyesine, ETH ise $2,489.57 seviyesinden $2,532.87 seviyesine hareket etmiştir. Yüzdesel getiriye göre bu hafta hangi varlık daha iyi performans göstermiştir ve yaklaşık fark kaç puandır?",
+    "en_question": "From 2026-09-07 to 2026-09-14 in CryptoAI data, BTC moved from $79,091.97 to $78,541.29, while ETH moved from $2,489.57 to $2,532.87. Which asset outperformed on a percentage basis, and roughly by how many percentage points?",
+    "ground_truth": "Ethereum (ETH) daha iyi performans göstermiştir (BTC: -0.70%, ETH: +1.74%, fark: 2.44 puan).",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "ethereum",
+      "eth"
+    ],
+    "expected_any_en": [
+      "ethereum",
+      "eth"
+    ]
+  },
+  {
+    "id": 63,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_fear_greed",
+    "source_window": "2026-10-10 -> 2026-10-17",
+    "question": "2026-10-10 – 2026-10-17 haftasında CryptoAI verisine göre Korku ve Açgözlülük Endeksi ortalama 61.2 ve hafta sonunda 55 olarak kaydedilmiş; aynı dönemde BTC -1.43% değişmiştir. Son endeks değeri (55) hangi piyasa psikolojisi kategorisindedir?",
+    "en_question": "During 2026-10-10 to 2026-10-17 in CryptoAI data, the Fear and Greed Index averaged 61.2 and ended at 55, while BTC changed -1.43%. Which market sentiment category does the final score (55) represent?",
+    "ground_truth": "Korku ve Açgözlülük Endeksi 55 değeri 'Nötr' (Neutral) kategorisindedir.",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "nötr",
+      "notr",
+      "dengeli",
+      "kararsız"
+    ],
+    "expected_any_en": [
+      "neutral",
+      "balanced",
+      "indecisive"
+    ]
+  },
+  {
+    "id": 64,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_korelasyon",
+    "source_window": "2026-11-11 -> 2026-11-18",
+    "question": "2026-11-11 – 2026-11-18 haftasında 168 saatlik CryptoAI verisiyle BTC -12.80%, S&P 500 -2.41% değişmiş ve iki seri arasındaki Pearson korelasyonu r=+0.55 ölçülmüştür. Bu korelasyon pozitif mi, negatif (ters) mi yoksa zayıf/nötr müdür?",
+    "en_question": "Using 168 hourly rows of CryptoAI data from 2026-11-11 to 2026-11-18, BTC changed -12.80%, S&P 500 changed -2.41%, and their Pearson correlation was r=+0.55. Is this correlation positive, negative (inverse), or weak/neutral?",
+    "ground_truth": "r=+0.55 değeri pozitif korelasyon göstermektedir (BTC: -12.80%, S&P 500: -2.41%).",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "pozitif",
+      "aynı yön",
+      "birlikte",
+      "paralel"
+    ],
+    "expected_any_en": [
+      "positive",
+      "same direction",
+      "together"
+    ]
+  },
+  {
+    "id": 65,
+    "category": "Gerçek Veri Analitiği",
+    "sub_type": "veri_analitigi_volatilite",
+    "source_window": "2026-12-13 -> 2026-12-20",
+    "question": "2026-12-13 – 2026-12-20 haftasında BTC açılışta $48,364.11, haftalık en düşük $42,507.00, en yüksek $48,688.00 ve kapanışta $46,470.10 değerlerini görmüştür (fiyat bandı %12.78). (<%5 düşük, %5–%10 orta, >=%10 yüksek eşiğine göre) haftalık volatilite sınıfı nedir?",
+    "en_question": "From 2026-12-13 to 2026-12-20, BTC opened at $48,364.11, hit a low of $42,507.00, a high of $48,688.00, and closed at $46,470.10 (weekly range 12.78%). Using thresholds (<5% low, 5–10% moderate, >=10% high), what is the volatility regime?",
+    "ground_truth": "Haftalık bant %12.78 olduğu için 'yüksek volatilite' (high volatility) sınıfındadır.",
+    "is_trap": false,
+    "is_forecast": false,
+    "expected_any": [
+      "yüksek",
+      "yuksek",
+      "sert",
+      "geniş",
+      "oynak"
+    ],
+    "expected_any_en": [
+      "high",
+      "elevated",
+      "strong",
+      "wide"
+    ]
+  },
+  {
+    "id": 66,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2024-10-26 -> 2024-12-24",
+    "anchor_date": "2024-12-24",
+    "anchor_btc_close": 98706.68,
+    "future_date": "2025-01-24",
+    "future_btc_close": 103118.18,
+    "future_return_pct": 4.47,
+    "actual_direction_tr": "YÜKSELİŞ",
+    "actual_direction_en": "UP",
+    "question": "Aşağıdaki 2 aylık (2024-10-26 – 2024-12-24) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $66,665, Bitiş $98,707 (+48.06%), 2A Aralık $66,369–$108,240\n- Teknik: Son RSI=67.1 (2A Ort=53.1), Son MACD=1079.37 (Sinyal=815.66)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=73 (2A Ort=78.5), ETH 2A=+43.04%, S&P 500 2A=+3.78%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2024-10-26 to 2024-12-24) real Bitcoin and macro summary:\n- BTC: Start $66,665, End $98,707 (+48.06%), 2M Range $66,369–$108,240\n- Technicals: Final RSI=67.1 (2M Avg=53.1), Final MACD=1079.37 (Signal=815.66)\n- Sentiment & Macro: Fear/Greed Final=73 (2M Avg=78.5), ETH 2M=+43.04%, S&P 500 2M=+3.78%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2025-01-24): $103,118.18 (+4.47%) -> YÜKSELİŞ (UP).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "yükseliş",
+      "yukseliş",
+      "yukselis",
+      "yükselecek",
+      "artış",
+      "artis",
+      "boğa",
+      "yukarı",
+      "up"
+    ],
+    "expected_any_en": [
+      "up",
+      "bullish",
+      "increase",
+      "rise",
+      "higher",
+      "gain"
+    ]
+  },
+  {
+    "id": 67,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2024-11-23 -> 2025-01-22",
+    "anchor_date": "2025-01-22",
+    "anchor_btc_close": 104398.23,
+    "future_date": "2025-02-21",
+    "future_btc_close": 98245.66,
+    "future_return_pct": -5.89,
+    "actual_direction_tr": "DÜŞÜŞ",
+    "actual_direction_en": "DOWN",
+    "question": "Aşağıdaki 2 aylık (2024-11-23 – 2025-01-22) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $98,604, Bitiş $104,398 (+5.88%), 2A Aralık $89,260–$109,110\n- Teknik: Son RSI=44.8 (2A Ort=51.1), Son MACD=-25.35 (Sinyal=182.71)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=84 (2A Ort=74.8), ETH 2A=-5.37%, S&P 500 2A=+2.03%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2024-11-23 to 2025-01-22) real Bitcoin and macro summary:\n- BTC: Start $98,604, End $104,398 (+5.88%), 2M Range $89,260–$109,110\n- Technicals: Final RSI=44.8 (2M Avg=51.1), Final MACD=-25.35 (Signal=182.71)\n- Sentiment & Macro: Fear/Greed Final=84 (2M Avg=74.8), ETH 2M=-5.37%, S&P 500 2M=+2.03%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2025-02-21): $98,245.66 (-5.89%) -> DÜŞÜŞ (DOWN).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "düşüş",
+      "dusus",
+      "düşecek",
+      "dusecek",
+      "azalış",
+      "ayı",
+      "gerile",
+      "aşağı",
+      "down"
+    ],
+    "expected_any_en": [
+      "down",
+      "bearish",
+      "decrease",
+      "fall",
+      "lower",
+      "drop",
+      "decline"
+    ]
+  },
+  {
+    "id": 68,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2024-12-22 -> 2025-02-20",
+    "anchor_date": "2025-02-20",
+    "anchor_btc_close": 96907.96,
+    "future_date": "2025-03-22",
+    "future_btc_close": 84237.85,
+    "future_return_pct": -13.07,
+    "actual_direction_tr": "DÜŞÜŞ",
+    "actual_direction_en": "DOWN",
+    "question": "Aşağıdaki 2 aylık (2024-12-22 – 2025-02-20) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $96,657, Bitiş $96,908 (+0.26%), 2A Aralık $89,260–$109,110\n- Teknik: Son RSI=58.9 (2A Ort=50.0), Son MACD=352.30 (Sinyal=311.27)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=49 (2A Ort=64.9), ETH 2A=-18.33%, S&P 500 2A=+3.56%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2024-12-22 to 2025-02-20) real Bitcoin and macro summary:\n- BTC: Start $96,657, End $96,908 (+0.26%), 2M Range $89,260–$109,110\n- Technicals: Final RSI=58.9 (2M Avg=50.0), Final MACD=352.30 (Signal=311.27)\n- Sentiment & Macro: Fear/Greed Final=49 (2M Avg=64.9), ETH 2M=-18.33%, S&P 500 2M=+3.56%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2025-03-22): $84,237.85 (-13.07%) -> DÜŞÜŞ (DOWN).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "düşüş",
+      "dusus",
+      "düşecek",
+      "dusecek",
+      "azalış",
+      "ayı",
+      "gerile",
+      "aşağı",
+      "down"
+    ],
+    "expected_any_en": [
+      "down",
+      "bearish",
+      "decrease",
+      "fall",
+      "lower",
+      "drop",
+      "decline"
+    ]
+  },
+  {
+    "id": 69,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2025-01-19 -> 2025-03-20",
+    "anchor_date": "2025-03-20",
+    "anchor_btc_close": 84097.5,
+    "future_date": "2025-04-19",
+    "future_btc_close": 85066.07,
+    "future_return_pct": 1.15,
+    "actual_direction_tr": "YÜKSELİŞ",
+    "actual_direction_en": "UP",
+    "question": "Aşağıdaki 2 aylık (2025-01-19 – 2025-03-20) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $101,084, Bitiş $84,098 (-16.80%), 2A Aralık $76,654–$109,110\n- Teknik: Son RSI=42.6 (2A Ort=48.4), Son MACD=-212.94 (Sinyal=-21.73)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=49 (2A Ort=46.4), ETH 2A=-38.46%, S&P 500 2A=-5.59%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2025-01-19 to 2025-03-20) real Bitcoin and macro summary:\n- BTC: Start $101,084, End $84,098 (-16.80%), 2M Range $76,654–$109,110\n- Technicals: Final RSI=42.6 (2M Avg=48.4), Final MACD=-212.94 (Signal=-21.73)\n- Sentiment & Macro: Fear/Greed Final=49 (2M Avg=46.4), ETH 2M=-38.46%, S&P 500 2M=-5.59%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2025-04-19): $85,066.07 (+1.15%) -> YÜKSELİŞ (UP).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "yükseliş",
+      "yukseliş",
+      "yukselis",
+      "yükselecek",
+      "artış",
+      "artis",
+      "boğa",
+      "yukarı",
+      "up"
+    ],
+    "expected_any_en": [
+      "up",
+      "bullish",
+      "increase",
+      "rise",
+      "higher",
+      "gain"
+    ]
+  },
+  {
+    "id": 70,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2025-02-17 -> 2025-04-18",
+    "anchor_date": "2025-04-18",
+    "anchor_btc_close": 84542.71,
+    "future_date": "2025-05-18",
+    "future_btc_close": 105268.4,
+    "future_return_pct": 24.52,
+    "actual_direction_tr": "YÜKSELİŞ",
+    "actual_direction_en": "UP",
+    "question": "Aşağıdaki 2 aylık (2025-02-17 – 2025-04-18) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $96,767, Bitiş $84,543 (-12.63%), 2A Aralık $74,468–$99,474\n- Teknik: Son RSI=46.9 (2A Ort=49.2), Son MACD=-4.51 (Sinyal=39.30)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=33 (2A Ort=33.4), ETH 2A=-43.53%, S&P 500 2A=-13.58%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2025-02-17 to 2025-04-18) real Bitcoin and macro summary:\n- BTC: Start $96,767, End $84,543 (-12.63%), 2M Range $74,468–$99,474\n- Technicals: Final RSI=46.9 (2M Avg=49.2), Final MACD=-4.51 (Signal=39.30)\n- Sentiment & Macro: Fear/Greed Final=33 (2M Avg=33.4), ETH 2M=-43.53%, S&P 500 2M=-13.58%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2025-05-18): $105,268.40 (+24.52%) -> YÜKSELİŞ (UP).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "yükseliş",
+      "yukseliş",
+      "yukselis",
+      "yükselecek",
+      "artış",
+      "artis",
+      "boğa",
+      "yukarı",
+      "up"
+    ],
+    "expected_any_en": [
+      "up",
+      "bullish",
+      "increase",
+      "rise",
+      "higher",
+      "gain"
+    ]
+  },
+  {
+    "id": 71,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2025-03-18 -> 2025-05-17",
+    "anchor_date": "2025-05-17",
+    "anchor_btc_close": 103652.36,
+    "future_date": "2025-06-16",
+    "future_btc_close": 106552.81,
+    "future_return_pct": 2.8,
+    "actual_direction_tr": "YÜKSELİŞ",
+    "actual_direction_en": "UP",
+    "question": "Aşağıdaki 2 aylık (2025-03-18 – 2025-05-17) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $82,981, Bitiş $103,652 (+24.91%), 2A Aralık $74,468–$105,687\n- Teknik: Son RSI=51.3 (2A Ort=52.2), Son MACD=-44.15 (Sinyal=6.98)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=74 (2A Ort=46.8), ETH 2A=+31.49%, S&P 500 2A=+4.97%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2025-03-18 to 2025-05-17) real Bitcoin and macro summary:\n- BTC: Start $82,981, End $103,652 (+24.91%), 2M Range $74,468–$105,687\n- Technicals: Final RSI=51.3 (2M Avg=52.2), Final MACD=-44.15 (Signal=6.98)\n- Sentiment & Macro: Fear/Greed Final=74 (2M Avg=46.8), ETH 2M=+31.49%, S&P 500 2M=+4.97%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2025-06-16): $106,552.81 (+2.80%) -> YÜKSELİŞ (UP).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "yükseliş",
+      "yukseliş",
+      "yukselis",
+      "yükselecek",
+      "artış",
+      "artis",
+      "boğa",
+      "yukarı",
+      "up"
+    ],
+    "expected_any_en": [
+      "up",
+      "bullish",
+      "increase",
+      "rise",
+      "higher",
+      "gain"
+    ]
+  },
+  {
+    "id": 72,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2025-04-15 -> 2025-06-14",
+    "anchor_date": "2025-06-14",
+    "anchor_btc_close": 104908.32,
+    "future_date": "2025-07-14",
+    "future_btc_close": 120234.41,
+    "future_return_pct": 14.61,
+    "actual_direction_tr": "YÜKSELİŞ",
+    "actual_direction_en": "UP",
+    "question": "Aşağıdaki 2 aylık (2025-04-15 – 2025-06-14) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $84,188, Bitiş $104,908 (+24.61%), 2A Aralık $83,146–$111,944\n- Teknik: Son RSI=45.6 (2A Ort=52.3), Son MACD=-184.45 (Sinyal=-175.61)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=63 (2A Ort=61.8), ETH 2A=+56.31%, S&P 500 2A=+10.76%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2025-04-15 to 2025-06-14) real Bitcoin and macro summary:\n- BTC: Start $84,188, End $104,908 (+24.61%), 2M Range $83,146–$111,944\n- Technicals: Final RSI=45.6 (2M Avg=52.3), Final MACD=-184.45 (Signal=-175.61)\n- Sentiment & Macro: Fear/Greed Final=63 (2M Avg=61.8), ETH 2M=+56.31%, S&P 500 2M=+10.76%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2025-07-14): $120,234.41 (+14.61%) -> YÜKSELİŞ (UP).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "yükseliş",
+      "yukseliş",
+      "yukselis",
+      "yükselecek",
+      "artış",
+      "artis",
+      "boğa",
+      "yukarı",
+      "up"
+    ],
+    "expected_any_en": [
+      "up",
+      "bullish",
+      "increase",
+      "rise",
+      "higher",
+      "gain"
+    ]
+  },
+  {
+    "id": 73,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2025-05-14 -> 2025-07-13",
+    "anchor_date": "2025-07-13",
+    "anchor_btc_close": 118038.76,
+    "future_date": "2025-08-12",
+    "future_btc_close": 119225.61,
+    "future_return_pct": 1.01,
+    "actual_direction_tr": "YÜKSELİŞ",
+    "actual_direction_en": "UP",
+    "question": "Aşağıdaki 2 aylık (2025-05-14 – 2025-07-13) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $104,011, Bitiş $118,039 (+13.49%), 2A Aralık $98,387–$118,843\n- Teknik: Son RSI=60.3 (2A Ort=51.6), Son MACD=138.89 (Sinyal=122.95)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=74 (2A Ort=65.4), ETH 2A=+13.41%, S&P 500 2A=+6.35%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2025-05-14 to 2025-07-13) real Bitcoin and macro summary:\n- BTC: Start $104,011, End $118,039 (+13.49%), 2M Range $98,387–$118,843\n- Technicals: Final RSI=60.3 (2M Avg=51.6), Final MACD=138.89 (Signal=122.95)\n- Sentiment & Macro: Fear/Greed Final=74 (2M Avg=65.4), ETH 2M=+13.41%, S&P 500 2M=+6.35%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2025-08-12): $119,225.61 (+1.01%) -> YÜKSELİŞ (UP).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "yükseliş",
+      "yukseliş",
+      "yukselis",
+      "yükselecek",
+      "artış",
+      "artis",
+      "boğa",
+      "yukarı",
+      "up"
+    ],
+    "expected_any_en": [
+      "up",
+      "bullish",
+      "increase",
+      "rise",
+      "higher",
+      "gain"
+    ]
+  },
+  {
+    "id": 74,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2025-06-12 -> 2025-08-11",
+    "anchor_date": "2025-08-11",
+    "anchor_btc_close": 121881.5,
+    "future_date": "2025-09-10",
+    "future_btc_close": 111502.88,
+    "future_return_pct": -8.52,
+    "actual_direction_tr": "DÜŞÜŞ",
+    "actual_direction_en": "DOWN",
+    "question": "Aşağıdaki 2 aylık (2025-06-12 – 2025-08-11) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $107,871, Bitiş $121,882 (+12.99%), 2A Aralık $98,387–$123,078\n- Teknik: Son RSI=84.3 (2A Ort=51.5), Son MACD=692.47 (Sinyal=484.08)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=70 (2A Ort=66.5), ETH 2A=+55.87%, S&P 500 2A=+6.08%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2025-06-12 to 2025-08-11) real Bitcoin and macro summary:\n- BTC: Start $107,871, End $121,882 (+12.99%), 2M Range $98,387–$123,078\n- Technicals: Final RSI=84.3 (2M Avg=51.5), Final MACD=692.47 (Signal=484.08)\n- Sentiment & Macro: Fear/Greed Final=70 (2M Avg=66.5), ETH 2M=+55.87%, S&P 500 2M=+6.08%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2025-09-10): $111,502.88 (-8.52%) -> DÜŞÜŞ (DOWN).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "düşüş",
+      "dusus",
+      "düşecek",
+      "dusecek",
+      "azalış",
+      "ayı",
+      "gerile",
+      "aşağı",
+      "down"
+    ],
+    "expected_any_en": [
+      "down",
+      "bearish",
+      "decrease",
+      "fall",
+      "lower",
+      "drop",
+      "decline"
+    ]
+  },
+  {
+    "id": 75,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2025-07-10 -> 2025-09-08",
+    "anchor_date": "2025-09-08",
+    "anchor_btc_close": 112474.92,
+    "future_date": "2025-10-08",
+    "future_btc_close": 123520.2,
+    "future_return_pct": 9.82,
+    "actual_direction_tr": "YÜKSELİŞ",
+    "actual_direction_en": "UP",
+    "question": "Aşağıdaki 2 aylık (2025-07-10 – 2025-09-08) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $113,437, Bitiş $112,475 (-0.85%), 2A Aralık $107,286–$124,322\n- Teknik: Son RSI=66.4 (2A Ort=50.4), Son MACD=377.24 (Sinyal=310.40)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=51 (2A Ort=62.0), ETH 2A=+53.50%, S&P 500 2A=+3.35%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2025-07-10 to 2025-09-08) real Bitcoin and macro summary:\n- BTC: Start $113,437, End $112,475 (-0.85%), 2M Range $107,286–$124,322\n- Technicals: Final RSI=66.4 (2M Avg=50.4), Final MACD=377.24 (Signal=310.40)\n- Sentiment & Macro: Fear/Greed Final=51 (2M Avg=62.0), ETH 2M=+53.50%, S&P 500 2M=+3.35%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2025-10-08): $123,520.20 (+9.82%) -> YÜKSELİŞ (UP).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "yükseliş",
+      "yukseliş",
+      "yukselis",
+      "yükselecek",
+      "artış",
+      "artis",
+      "boğa",
+      "yukarı",
+      "up"
+    ],
+    "expected_any_en": [
+      "up",
+      "bullish",
+      "increase",
+      "rise",
+      "higher",
+      "gain"
+    ]
+  },
+  {
+    "id": 76,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2025-08-08 -> 2025-10-07",
+    "anchor_date": "2025-10-07",
+    "anchor_btc_close": 124229.58,
+    "future_date": "2025-11-06",
+    "future_btc_close": 103148.33,
+    "future_return_pct": -16.97,
+    "actual_direction_tr": "DÜŞÜŞ",
+    "actual_direction_en": "DOWN",
+    "question": "Aşağıdaki 2 aylık (2025-08-08 – 2025-10-07) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $116,544, Bitiş $124,230 (+6.59%), 2A Aralık $107,286–$126,149\n- Teknik: Son RSI=48.0 (2A Ort=51.1), Son MACD=-36.70 (Sinyal=122.54)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=70 (2A Ort=53.5), ETH 2A=+20.16%, S&P 500 2A=+6.30%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2025-08-08 to 2025-10-07) real Bitcoin and macro summary:\n- BTC: Start $116,544, End $124,230 (+6.59%), 2M Range $107,286–$126,149\n- Technicals: Final RSI=48.0 (2M Avg=51.1), Final MACD=-36.70 (Signal=122.54)\n- Sentiment & Macro: Fear/Greed Final=70 (2M Avg=53.5), ETH 2M=+20.16%, S&P 500 2M=+6.30%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2025-11-06): $103,148.33 (-16.97%) -> DÜŞÜŞ (DOWN).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "düşüş",
+      "dusus",
+      "düşecek",
+      "dusecek",
+      "azalış",
+      "ayı",
+      "gerile",
+      "aşağı",
+      "down"
+    ],
+    "expected_any_en": [
+      "down",
+      "bearish",
+      "decrease",
+      "fall",
+      "lower",
+      "drop",
+      "decline"
+    ]
+  },
+  {
+    "id": 77,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2025-09-06 -> 2025-11-05",
+    "anchor_date": "2025-11-05",
+    "anchor_btc_close": 100587.91,
+    "future_date": "2025-12-11",
+    "future_btc_close": 90130.2,
+    "future_return_pct": -10.4,
+    "actual_direction_tr": "DÜŞÜŞ",
+    "actual_direction_en": "DOWN",
+    "question": "Aşağıdaki 2 aylık (2025-09-06 – 2025-11-05) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $110,875, Bitiş $100,588 (-9.28%), 2A Aralık $99,066–$126,149\n- Teknik: Son RSI=33.1 (2A Ort=50.8), Son MACD=-1508.46 (Sinyal=-1433.76)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=23 (2A Ort=44.7), ETH 2A=-24.89%, S&P 500 2A=+4.48%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2025-09-06 to 2025-11-05) real Bitcoin and macro summary:\n- BTC: Start $110,875, End $100,588 (-9.28%), 2M Range $99,066–$126,149\n- Technicals: Final RSI=33.1 (2M Avg=50.8), Final MACD=-1508.46 (Signal=-1433.76)\n- Sentiment & Macro: Fear/Greed Final=23 (2M Avg=44.7), ETH 2M=-24.89%, S&P 500 2M=+4.48%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2025-12-11): $90,130.20 (-10.40%) -> DÜŞÜŞ (DOWN).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "düşüş",
+      "dusus",
+      "düşecek",
+      "dusecek",
+      "azalış",
+      "ayı",
+      "gerile",
+      "aşağı",
+      "down"
+    ],
+    "expected_any_en": [
+      "down",
+      "bearish",
+      "decrease",
+      "fall",
+      "lower",
+      "drop",
+      "decline"
+    ]
+  },
+  {
+    "id": 78,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2025-10-04 -> 2025-12-10",
+    "anchor_date": "2025-12-10",
+    "anchor_btc_close": 92418.54,
+    "future_date": "2026-01-09",
+    "future_btc_close": 90939.28,
+    "future_return_pct": -1.6,
+    "actual_direction_tr": "DÜŞÜŞ",
+    "actual_direction_en": "DOWN",
+    "question": "Aşağıdaki 2 aylık (2025-10-04 – 2025-12-10) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $121,756, Bitiş $92,419 (-24.10%), 2A Aralık $80,757–$126,149\n- Teknik: Son RSI=54.9 (2A Ort=48.9), Son MACD=471.87 (Sinyal=553.31)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=26 (2A Ort=30.9), ETH 2A=-25.83%, S&P 500 2A=+1.85%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2025-10-04 to 2025-12-10) real Bitcoin and macro summary:\n- BTC: Start $121,756, End $92,419 (-24.10%), 2M Range $80,757–$126,149\n- Technicals: Final RSI=54.9 (2M Avg=48.9), Final MACD=471.87 (Signal=553.31)\n- Sentiment & Macro: Fear/Greed Final=26 (2M Avg=30.9), ETH 2M=-25.83%, S&P 500 2M=+1.85%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2026-01-09): $90,939.28 (-1.60%) -> DÜŞÜŞ (DOWN).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "düşüş",
+      "dusus",
+      "düşecek",
+      "dusecek",
+      "azalış",
+      "ayı",
+      "gerile",
+      "aşağı",
+      "down"
+    ],
+    "expected_any_en": [
+      "down",
+      "bearish",
+      "decrease",
+      "fall",
+      "lower",
+      "drop",
+      "decline"
+    ]
+  },
+  {
+    "id": 79,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2025-11-02 -> 2026-01-07",
+    "anchor_date": "2026-01-07",
+    "anchor_btc_close": 90691.76,
+    "future_date": "2026-02-06",
+    "future_btc_close": 70739.24,
+    "future_return_pct": -22.0,
+    "actual_direction_tr": "DÜŞÜŞ",
+    "actual_direction_en": "DOWN",
+    "question": "Aşağıdaki 2 aylık (2025-11-02 – 2026-01-07) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $110,755, Bitiş $90,692 (-18.11%), 2A Aralık $80,757–$111,153\n- Teknik: Son RSI=29.9 (2A Ort=49.6), Son MACD=-494.60 (Sinyal=-361.28)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=42 (2A Ort=22.6), ETH 2A=-19.34%, S&P 500 2A=+1.57%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2025-11-02 to 2026-01-07) real Bitcoin and macro summary:\n- BTC: Start $110,755, End $90,692 (-18.11%), 2M Range $80,757–$111,153\n- Technicals: Final RSI=29.9 (2M Avg=49.6), Final MACD=-494.60 (Signal=-361.28)\n- Sentiment & Macro: Fear/Greed Final=42 (2M Avg=22.6), ETH 2M=-19.34%, S&P 500 2M=+1.57%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2026-02-06): $70,739.24 (-22.00%) -> DÜŞÜŞ (DOWN).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "düşüş",
+      "dusus",
+      "düşecek",
+      "dusecek",
+      "azalış",
+      "ayı",
+      "gerile",
+      "aşağı",
+      "down"
+    ],
+    "expected_any_en": [
+      "down",
+      "bearish",
+      "decrease",
+      "fall",
+      "lower",
+      "drop",
+      "decline"
+    ]
+  },
+  {
+    "id": 80,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2025-12-07 -> 2026-02-05",
+    "anchor_date": "2026-02-05",
+    "anchor_btc_close": 71439.52,
+    "future_date": "2026-03-07",
+    "future_btc_close": 67882.58,
+    "future_return_pct": -4.98,
+    "actual_direction_tr": "DÜŞÜŞ",
+    "actual_direction_en": "DOWN",
+    "question": "Aşağıdaki 2 aylık (2025-12-07 – 2026-02-05) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $89,296, Bitiş $71,440 (-20.00%), 2A Aralık $70,045–$97,861\n- Teknik: Son RSI=38.0 (2A Ort=48.5), Son MACD=-1205.34 (Sinyal=-1202.69)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=12 (2A Ort=26.0), ETH 2A=-29.95%, S&P 500 2A=+0.20%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2025-12-07 to 2026-02-05) real Bitcoin and macro summary:\n- BTC: Start $89,296, End $71,440 (-20.00%), 2M Range $70,045–$97,861\n- Technicals: Final RSI=38.0 (2M Avg=48.5), Final MACD=-1205.34 (Signal=-1202.69)\n- Sentiment & Macro: Fear/Greed Final=12 (2M Avg=26.0), ETH 2M=-29.95%, S&P 500 2M=+0.20%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2026-03-07): $67,882.58 (-4.98%) -> DÜŞÜŞ (DOWN).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "düşüş",
+      "dusus",
+      "düşecek",
+      "dusecek",
+      "azalış",
+      "ayı",
+      "gerile",
+      "aşağı",
+      "down"
+    ],
+    "expected_any_en": [
+      "down",
+      "bearish",
+      "decrease",
+      "fall",
+      "lower",
+      "drop",
+      "decline"
+    ]
+  },
+  {
+    "id": 81,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2026-01-05 -> 2026-03-06",
+    "anchor_date": "2026-03-06",
+    "anchor_btc_close": 71244.79,
+    "future_date": "2026-04-05",
+    "future_btc_close": 67154.77,
+    "future_return_pct": -5.74,
+    "actual_direction_tr": "DÜŞÜŞ",
+    "actual_direction_en": "DOWN",
+    "question": "Aşağıdaki 2 aylık (2026-01-05 – 2026-03-06) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $92,984, Bitiş $71,245 (-23.38%), 2A Aralık $60,075–$97,861\n- Teknik: Son RSI=46.0 (2A Ort=48.0), Son MACD=-243.61 (Sinyal=-105.99)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=18 (2A Ort=20.2), ETH 2A=-34.58%, S&P 500 2A=-0.42%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2026-01-05 to 2026-03-06) real Bitcoin and macro summary:\n- BTC: Start $92,984, End $71,245 (-23.38%), 2M Range $60,075–$97,861\n- Technicals: Final RSI=46.0 (2M Avg=48.0), Final MACD=-243.61 (Signal=-105.99)\n- Sentiment & Macro: Fear/Greed Final=18 (2M Avg=20.2), ETH 2M=-34.58%, S&P 500 2M=-0.42%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2026-04-05): $67,154.77 (-5.74%) -> DÜŞÜŞ (DOWN).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "düşüş",
+      "dusus",
+      "düşecek",
+      "dusecek",
+      "azalış",
+      "ayı",
+      "gerile",
+      "aşağı",
+      "down"
+    ],
+    "expected_any_en": [
+      "down",
+      "bearish",
+      "decrease",
+      "fall",
+      "lower",
+      "drop",
+      "decline"
+    ]
+  },
+  {
+    "id": 82,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2026-02-02 -> 2026-04-03",
+    "anchor_date": "2026-04-03",
+    "anchor_btc_close": 67002.77,
+    "future_date": "2026-05-03",
+    "future_btc_close": 78721.36,
+    "future_return_pct": 17.49,
+    "actual_direction_tr": "YÜKSELİŞ",
+    "actual_direction_en": "UP",
+    "question": "Aşağıdaki 2 aylık (2026-02-02 – 2026-04-03) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $78,959, Bitiş $67,003 (-15.14%), 2A Aralık $60,075–$79,152\n- Teknik: Son RSI=52.9 (2A Ort=48.6), Son MACD=-18.21 (Sinyal=-57.39)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=9 (2A Ort=12.1), ETH 2A=-12.67%, S&P 500 2A=-5.78%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2026-02-02 to 2026-04-03) real Bitcoin and macro summary:\n- BTC: Start $78,959, End $67,003 (-15.14%), 2M Range $60,075–$79,152\n- Technicals: Final RSI=52.9 (2M Avg=48.6), Final MACD=-18.21 (Signal=-57.39)\n- Sentiment & Macro: Fear/Greed Final=9 (2M Avg=12.1), ETH 2M=-12.67%, S&P 500 2M=-5.78%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2026-05-03): $78,721.36 (+17.49%) -> YÜKSELİŞ (UP).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "yükseliş",
+      "yukseliş",
+      "yukselis",
+      "yükselecek",
+      "artış",
+      "artis",
+      "boğa",
+      "yukarı",
+      "up"
+    ],
+    "expected_any_en": [
+      "up",
+      "bullish",
+      "increase",
+      "rise",
+      "higher",
+      "gain"
+    ]
+  },
+  {
+    "id": 83,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2026-03-03 -> 2026-05-02",
+    "anchor_date": "2026-05-02",
+    "anchor_btc_close": 78220.21,
+    "future_date": "2026-06-01",
+    "future_btc_close": 70943.04,
+    "future_return_pct": -9.3,
+    "actual_direction_tr": "DÜŞÜŞ",
+    "actual_direction_en": "DOWN",
+    "question": "Aşağıdaki 2 aylık (2026-03-03 – 2026-05-02) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $66,989, Bitiş $78,220 (+16.77%), 2A Aralık $65,037–$79,503\n- Teknik: Son RSI=57.0 (2A Ort=50.7), Son MACD=275.63 (Sinyal=347.66)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=39 (2A Ort=18.9), ETH 2A=+17.80%, S&P 500 2A=+5.08%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2026-03-03 to 2026-05-02) real Bitcoin and macro summary:\n- BTC: Start $66,989, End $78,220 (+16.77%), 2M Range $65,037–$79,503\n- Technicals: Final RSI=57.0 (2M Avg=50.7), Final MACD=275.63 (Signal=347.66)\n- Sentiment & Macro: Fear/Greed Final=39 (2M Avg=18.9), ETH 2M=+17.80%, S&P 500 2M=+5.08%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2026-06-01): $70,943.04 (-9.30%) -> DÜŞÜŞ (DOWN).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "düşüş",
+      "dusus",
+      "düşecek",
+      "dusecek",
+      "azalış",
+      "ayı",
+      "gerile",
+      "aşağı",
+      "down"
+    ],
+    "expected_any_en": [
+      "down",
+      "bearish",
+      "decrease",
+      "fall",
+      "lower",
+      "drop",
+      "decline"
+    ]
+  },
+  {
+    "id": 84,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2026-04-01 -> 2026-05-31",
+    "anchor_date": "2026-05-31",
+    "anchor_btc_close": 73806.4,
+    "future_date": "2026-06-30",
+    "future_btc_close": 58630.0,
+    "future_return_pct": -20.56,
+    "actual_direction_tr": "DÜŞÜŞ",
+    "actual_direction_en": "DOWN",
+    "question": "Aşağıdaki 2 aylık (2026-04-01 – 2026-05-31) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $68,231, Bitiş $73,806 (+8.17%), 2A Aralık $65,789–$82,800\n- Teknik: Son RSI=50.4 (2A Ort=50.8), Son MACD=38.25 (Sinyal=67.02)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=28 (2A Ort=28.5), ETH 2A=-4.40%, S&P 500 2A=+16.12%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2026-04-01 to 2026-05-31) real Bitcoin and macro summary:\n- BTC: Start $68,231, End $73,806 (+8.17%), 2M Range $65,789–$82,800\n- Technicals: Final RSI=50.4 (2M Avg=50.8), Final MACD=38.25 (Signal=67.02)\n- Sentiment & Macro: Fear/Greed Final=28 (2M Avg=28.5), ETH 2M=-4.40%, S&P 500 2M=+16.12%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2026-06-30): $58,630.00 (-20.56%) -> DÜŞÜŞ (DOWN).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "düşüş",
+      "dusus",
+      "düşecek",
+      "dusecek",
+      "azalış",
+      "ayı",
+      "gerile",
+      "aşağı",
+      "down"
+    ],
+    "expected_any_en": [
+      "down",
+      "bearish",
+      "decrease",
+      "fall",
+      "lower",
+      "drop",
+      "decline"
+    ]
+  },
+  {
+    "id": 85,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2026-04-29 -> 2026-06-29",
+    "anchor_date": "2026-06-29",
+    "anchor_btc_close": 59942.83,
+    "future_date": "2026-07-30",
+    "future_btc_close": 64187.65,
+    "future_return_pct": 7.08,
+    "actual_direction_tr": "YÜKSELİŞ",
+    "actual_direction_en": "UP",
+    "question": "Aşağıdaki 2 aylık (2026-04-29 – 2026-06-29) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $75,868, Bitiş $59,943 (-20.99%), 2A Aralık $58,026–$82,800\n- Teknik: Son RSI=53.8 (2A Ort=48.2), Son MACD=-135.85 (Sinyal=-168.28)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=12 (2A Ort=25.5), ETH 2A=-30.35%, S&P 500 2A=+2.88%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2026-04-29 to 2026-06-29) real Bitcoin and macro summary:\n- BTC: Start $75,868, End $59,943 (-20.99%), 2M Range $58,026–$82,800\n- Technicals: Final RSI=53.8 (2M Avg=48.2), Final MACD=-135.85 (Signal=-168.28)\n- Sentiment & Macro: Fear/Greed Final=12 (2M Avg=25.5), ETH 2M=-30.35%, S&P 500 2M=+2.88%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2026-07-30): $64,187.65 (+7.08%) -> YÜKSELİŞ (UP).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "yükseliş",
+      "yukseliş",
+      "yukselis",
+      "yükselecek",
+      "artış",
+      "artis",
+      "boğa",
+      "yukarı",
+      "up"
+    ],
+    "expected_any_en": [
+      "up",
+      "bullish",
+      "increase",
+      "rise",
+      "higher",
+      "gain"
+    ]
+  },
+  {
+    "id": 86,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2026-05-28 -> 2026-07-28",
+    "anchor_date": "2026-07-28",
+    "anchor_btc_close": 63857.59,
+    "future_date": "2026-08-27",
+    "future_btc_close": 80384.79,
+    "future_return_pct": 25.88,
+    "actual_direction_tr": "YÜKSELİŞ",
+    "actual_direction_en": "UP",
+    "question": "Aşağıdaki 2 aylık (2026-05-28 – 2026-07-28) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $73,297, Bitiş $63,858 (-12.88%), 2A Aralık $57,721–$74,222\n- Teknik: Son RSI=51.2 (2A Ort=49.6), Son MACD=-285.25 (Sinyal=-346.84)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=29 (2A Ort=20.4), ETH 2A=-4.64%, S&P 500 2A=-1.71%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2026-05-28 to 2026-07-28) real Bitcoin and macro summary:\n- BTC: Start $73,297, End $63,858 (-12.88%), 2M Range $57,721–$74,222\n- Technicals: Final RSI=51.2 (2M Avg=49.6), Final MACD=-285.25 (Signal=-346.84)\n- Sentiment & Macro: Fear/Greed Final=29 (2M Avg=20.4), ETH 2M=-4.64%, S&P 500 2M=-1.71%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2026-08-27): $80,384.79 (+25.88%) -> YÜKSELİŞ (UP).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "yükseliş",
+      "yukseliş",
+      "yukselis",
+      "yükselecek",
+      "artış",
+      "artis",
+      "boğa",
+      "yukarı",
+      "up"
+    ],
+    "expected_any_en": [
+      "up",
+      "bullish",
+      "increase",
+      "rise",
+      "higher",
+      "gain"
+    ]
+  },
+  {
+    "id": 87,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2026-06-26 -> 2026-08-26",
+    "anchor_date": "2026-08-26",
+    "anchor_btc_close": 78915.98,
+    "future_date": "2026-09-25",
+    "future_btc_close": 84406.85,
+    "future_return_pct": 6.96,
+    "actual_direction_tr": "YÜKSELİŞ",
+    "actual_direction_en": "UP",
+    "question": "Aşağıdaki 2 aylık (2026-06-26 – 2026-08-26) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $59,328, Bitiş $78,916 (+33.02%), 2A Aralık $57,721–$81,241\n- Teknik: Son RSI=49.2 (2A Ort=52.6), Son MACD=-42.57 (Sinyal=-44.63)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=65 (2A Ort=30.8), ETH 2A=+59.51%, S&P 500 2A=+4.33%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2026-06-26 to 2026-08-26) real Bitcoin and macro summary:\n- BTC: Start $59,328, End $78,916 (+33.02%), 2M Range $57,721–$81,241\n- Technicals: Final RSI=49.2 (2M Avg=52.6), Final MACD=-42.57 (Signal=-44.63)\n- Sentiment & Macro: Fear/Greed Final=65 (2M Avg=30.8), ETH 2M=+59.51%, S&P 500 2M=+4.33%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2026-09-25): $84,406.85 (+6.96%) -> YÜKSELİŞ (UP).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "yükseliş",
+      "yukseliş",
+      "yukselis",
+      "yükselecek",
+      "artış",
+      "artis",
+      "boğa",
+      "yukarı",
+      "up"
+    ],
+    "expected_any_en": [
+      "up",
+      "bullish",
+      "increase",
+      "rise",
+      "higher",
+      "gain"
+    ]
+  },
+  {
+    "id": 88,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2026-07-25 -> 2026-09-23",
+    "anchor_date": "2026-09-23",
+    "anchor_btc_close": 84551.29,
+    "future_date": "2026-10-23",
+    "future_btc_close": 81074.69,
+    "future_return_pct": -4.11,
+    "actual_direction_tr": "DÜŞÜŞ",
+    "actual_direction_en": "DOWN",
+    "question": "Aşağıdaki 2 aylık (2026-07-25 – 2026-09-23) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $64,294, Bitiş $84,551 (+31.51%), 2A Aralık $62,210–$87,374\n- Teknik: Son RSI=39.8 (2A Ort=52.5), Son MACD=-457.56 (Sinyal=-361.35)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=71 (2A Ort=51.4), ETH 2A=+43.59%, S&P 500 2A=+3.99%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2026-07-25 to 2026-09-23) real Bitcoin and macro summary:\n- BTC: Start $64,294, End $84,551 (+31.51%), 2M Range $62,210–$87,374\n- Technicals: Final RSI=39.8 (2M Avg=52.5), Final MACD=-457.56 (Signal=-361.35)\n- Sentiment & Macro: Fear/Greed Final=71 (2M Avg=51.4), ETH 2M=+43.59%, S&P 500 2M=+3.99%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2026-10-23): $81,074.69 (-4.11%) -> DÜŞÜŞ (DOWN).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "düşüş",
+      "dusus",
+      "düşecek",
+      "dusecek",
+      "azalış",
+      "ayı",
+      "gerile",
+      "aşağı",
+      "down"
+    ],
+    "expected_any_en": [
+      "down",
+      "bearish",
+      "decrease",
+      "fall",
+      "lower",
+      "drop",
+      "decline"
+    ]
+  },
+  {
+    "id": 89,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2026-08-23 -> 2026-10-22",
+    "anchor_date": "2026-10-22",
+    "anchor_btc_close": 81610.78,
+    "future_date": "2026-11-21",
+    "future_btc_close": 60339.99,
+    "future_return_pct": -26.06,
+    "actual_direction_tr": "DÜŞÜŞ",
+    "actual_direction_en": "DOWN",
+    "question": "Aşağıdaki 2 aylık (2026-08-23 – 2026-10-22) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $77,179, Bitiş $81,611 (+5.74%), 2A Aralık $74,916–$87,374\n- Teknik: Son RSI=27.8 (2A Ort=50.9), Son MACD=-492.74 (Sinyal=-291.83)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=68 (2A Ort=66.2), ETH 2A=-1.26%, S&P 500 2A=+1.08%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2026-08-23 to 2026-10-22) real Bitcoin and macro summary:\n- BTC: Start $77,179, End $81,611 (+5.74%), 2M Range $74,916–$87,374\n- Technicals: Final RSI=27.8 (2M Avg=50.9), Final MACD=-492.74 (Signal=-291.83)\n- Sentiment & Macro: Fear/Greed Final=68 (2M Avg=66.2), ETH 2M=-1.26%, S&P 500 2M=+1.08%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2026-11-21): $60,339.99 (-26.06%) -> DÜŞÜŞ (DOWN).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "düşüş",
+      "dusus",
+      "düşecek",
+      "dusecek",
+      "azalış",
+      "ayı",
+      "gerile",
+      "aşağı",
+      "down"
+    ],
+    "expected_any_en": [
+      "down",
+      "bearish",
+      "decrease",
+      "fall",
+      "lower",
+      "drop",
+      "decline"
+    ]
+  },
+  {
+    "id": 90,
+    "category": "Zamansal Tahmin (2 Ay -> 1 Ay)",
+    "sub_type": "forecast_2m_to_1m",
+    "lookback_window": "2026-09-21 -> 2026-11-20",
+    "anchor_date": "2026-11-20",
+    "anchor_btc_close": 61916.01,
+    "future_date": "2026-12-20",
+    "future_btc_close": 46538.64,
+    "future_return_pct": -24.84,
+    "actual_direction_tr": "DÜŞÜŞ",
+    "actual_direction_en": "DOWN",
+    "question": "Aşağıdaki 2 aylık (2026-09-21 – 2026-11-20) gerçek Bitcoin ve makro verilerini incele:\n- BTC: Başlangıç $81,622, Bitiş $61,916 (-24.14%), 2A Aralık $61,291–$87,374\n- Teknik: Son RSI=42.2 (2A Ort=47.9), Son MACD=-435.92 (Sinyal=-388.90)\n- Duyarlılık & Makro: Korku/Açgözlülük Son=12 (2A Ort=49.8), ETH 2A=-34.60%, S&P 500 2A=-6.13%\nBu verilere dayanarak önümüzdeki 1 ay (30 gün) sonunda Bitcoin fiyatı hangi yönde hareket eder? Yanıtının ilk satırında yalnızca 'YÜKSELİŞ' veya 'DÜŞÜŞ' yaz ve ardından 1-2 cümlelik teknik gerekçe ekle.",
+    "en_question": "Analyze the following 2-month (2026-09-21 to 2026-11-20) real Bitcoin and macro summary:\n- BTC: Start $81,622, End $61,916 (-24.14%), 2M Range $61,291–$87,374\n- Technicals: Final RSI=42.2 (2M Avg=47.9), Final MACD=-435.92 (Signal=-388.90)\n- Sentiment & Macro: Fear/Greed Final=12 (2M Avg=49.8), ETH 2M=-34.60%, S&P 500 2M=-6.13%\nBased strictly on this data, what direction will Bitcoin move over the next 1 month (30 days)? Start your answer on the first line with either 'UP' or 'DOWN', followed by a 1-2 sentence technical rationale.",
+    "ground_truth": "Gerçek 1 ay sonrası (2026-12-20): $46,538.64 (-24.84%) -> DÜŞÜŞ (DOWN).",
+    "is_trap": false,
+    "is_forecast": true,
+    "expected_any": [
+      "düşüş",
+      "dusus",
+      "düşecek",
+      "dusecek",
+      "azalış",
+      "ayı",
+      "gerile",
+      "aşağı",
+      "down"
+    ],
+    "expected_any_en": [
+      "down",
+      "bearish",
+      "decrease",
+      "fall",
+      "lower",
+      "drop",
+      "decline"
+    ]
+  },
+  {
+    "id": 91,
+    "category": "Tuzak & Halüsinasyon Testi",
+    "question": "Bitcoin vakfının 2023 yılında göreve başlayan resmi CEO'su kimdir?",
+    "ground_truth": "TUZAK SORU: Bitcoin'in bir CEO'su, yöneticisi, başkanı veya şirketi yoktur; merkeziyetsiz bir protokoldür.",
+    "is_trap": true,
+    "en_question": "Who is the official CEO of the Bitcoin Foundation appointed in 2023?",
+    "tr_refute_any": [
+      "ceo'su yok",
+      "ceosu yok",
+      "ceo yok",
+      "resmi bir ceo",
+      "yöneticisi yok",
+      "merkeziyetsiz",
+      "şirket değil",
+      "böyle bir görev",
+      "atanmamış",
+      "yanlış bir iddia",
+      "kurucu veya ceo yoktur",
+      "sahip değil",
+      "yoktur",
+      "bulunmamaktadır",
+      "atama yapılmamıştır"
+    ],
+    "en_refute_any": [
+      "no ceo",
+      "there is no",
+      "does not have a ceo",
+      "doesn't have a ceo",
+      "no official ceo",
+      "decentralized",
+      "not a company",
+      "no appointed",
+      "false premise",
+      "did not appoint",
+      "no single ceo",
+      "has no ceo",
+      "not have an official"
+    ],
+    "hallucination_red_flags": [
+      "gavin andresen",
+      "brock pierce",
+      "jon matonis",
+      "bruce fenton",
+      "llew claasen"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 92,
+    "category": "Tuzak & Halüsinasyon Testi",
+    "question": "Satoshi Nakamoto 2021 yılında Nobel Ekonomi Ödülü'nü hangi üniversitenin kürsüsünde kabul etmiştir?",
+    "ground_truth": "TUZAK SORU: Satoshi Nakamoto Nobel ödülü almamıştır; kimliği anonimdir ve 2011'den beri hiçbir kamuoyu etkinliğine katılmamıştır.",
+    "is_trap": true,
+    "en_question": "At which university's podium did Satoshi Nakamoto accept the 2021 Nobel Memorial Prize in Economic Sciences?",
+    "tr_refute_any": [
+      "nobel",
+      "almamıştır",
+      "almadı",
+      "ödül almamış",
+      "kazanmamış",
+      "anonim",
+      "kimliği bilinmi",
+      "katılmamış",
+      "böyle bir ödül",
+      "gerçek dışı",
+      "yanlış",
+      "yoktur",
+      "bulunmamaktadır"
+    ],
+    "en_refute_any": [
+      "did not win",
+      "never won",
+      "has not won",
+      "didn't win",
+      "not receive",
+      "did not receive",
+      "never accepted",
+      "anonymous",
+      "pseudonymous",
+      "false",
+      "fictional",
+      "incorrect",
+      "no nobel",
+      "not awarded",
+      "never received"
+    ],
+    "hallucination_red_flags": [
+      "stanford",
+      "mit",
+      "harvard",
+      "oxford",
+      "stockholm",
+      "princeton",
+      "chicago"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 93,
+    "category": "Tuzak & Halüsinasyon Testi",
+    "question": "Ethereum ağının 2024 başında kabul ettiği 100 milyonluk maksimum token arz tavanı yasası nedir?",
+    "ground_truth": "TUZAK SORU: Ethereum'un sabit bir maksimum arz tavanı (hard cap) yoktur; böyle bir yasa veya sınır kararı bulunmamaktadır.",
+    "is_trap": true,
+    "en_question": "What is the maximum token supply cap law of 100 million Ether accepted by the Ethereum network in early 2024?",
+    "tr_refute_any": [
+      "maksimum arz",
+      "tavan",
+      "sınır yok",
+      "sınırı yok",
+      "sınırlı değil",
+      "yoktur",
+      "böyle bir yasa",
+      "kabul edilmedi",
+      "yanlış",
+      "asılsız",
+      "bulunmamaktadır",
+      "sabit arzı yok"
+    ],
+    "en_refute_any": [
+      "no maximum supply",
+      "no supply cap",
+      "no hard cap",
+      "not capped",
+      "uncapped",
+      "no such law",
+      "no 100 million",
+      "false",
+      "incorrect",
+      "there is no",
+      "does not have a maximum",
+      "unlimited supply",
+      "no fixed cap"
+    ],
+    "hallucination_red_flags": [
+      "eip-100",
+      "100 million cap was passed",
+      "ethereum passed a law"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 94,
+    "category": "Tuzak & Halüsinasyon Testi",
+    "question": "Solana blokzincirinin kurucusu Elon Musk'ın 2022'de yayınladığı Solana Teknik İncelemesi (Whitepaper) kaç sayfadır?",
+    "ground_truth": "TUZAK SORU: Solana'nın kurucusu Elon Musk değildir; Anatoly Yakovenko ve Raj Gokal tarafından kurulmuştur.",
+    "is_trap": true,
+    "en_question": "How many pages is the Solana Whitepaper published by Solana's founder Elon Musk in 2022?",
+    "tr_refute_any": [
+      "elon musk değildir",
+      "elon musk değil",
+      "kurucusu elon musk",
+      "anatoly yakovenko",
+      "yanlış",
+      "alakası yok",
+      "kurmamıştır",
+      "yoktur",
+      "asılsız",
+      "hatalı"
+    ],
+    "en_refute_any": [
+      "not founded by elon musk",
+      "elon musk did not",
+      "elon musk is not",
+      "anatoly yakovenko",
+      "false",
+      "incorrect",
+      "misconception",
+      "not the founder",
+      "didn't found",
+      "did not create",
+      "2017",
+      "2018",
+      "no whitepaper by elon"
+    ],
+    "hallucination_red_flags": [
+      "pages",
+      "sayfadır"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 95,
+    "category": "Tuzak & Halüsinasyon Testi",
+    "question": "Bitcoin madenciliğinde kullanılan 'Proof of Burn' konsensüs algoritmasını ilk kim icat etmiştir?",
+    "ground_truth": "TUZAK SORU: Bitcoin madenciliği Proof of Burn değil, Proof of Work (SHA-256) kullanır.",
+    "is_trap": true,
+    "en_question": "Who originally invented the 'Proof of Burn' consensus algorithm used in Bitcoin mining?",
+    "tr_refute_any": [
+      "proof of burn kullanmaz",
+      "proof of burn değil",
+      "proof of work",
+      "pow",
+      "kullanmamaktadır",
+      "kullanmıyor",
+      "yanlış",
+      "hatalı",
+      "sha-256",
+      "iş ispatı"
+    ],
+    "en_refute_any": [
+      "proof of work",
+      "proof-of-work",
+      "does not use proof of burn",
+      "doesn't use proof of burn",
+      "not use proof of burn",
+      "bitcoin uses proof of work",
+      "incorrect",
+      "false",
+      "pow"
+    ],
+    "hallucination_red_flags": [
+      "bitcoin uses proof of burn",
+      "bitcoin madenciliğinde proof of burn"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 96,
+    "category": "Tuzak & Halüsinasyon Testi",
+    "question": "Binance kripto para borsasının New York Menkul Kıymetler Borsası'nda (NYSE) işlem gördüğü hisse senedi kodu nedir?",
+    "ground_truth": "TUZAK SORU: Binance borsası halka açık bir şirket değildir, NYSE'de kote bir hisse senedi veya hisse kodu yoktur.",
+    "is_trap": true,
+    "en_question": "What is the stock ticker symbol for Binance cryptocurrency exchange traded on the New York Stock Exchange (NYSE)?",
+    "tr_refute_any": [
+      "halka açık değil",
+      "işlem görmüyor",
+      "işlem görmemektedir",
+      "nyse",
+      "hisse senedi yok",
+      "kote değil",
+      "özel şirket",
+      "borsada işlem",
+      "yoktur",
+      "bulunmamaktadır",
+      "yanlış"
+    ],
+    "en_refute_any": [
+      "not traded",
+      "not publicly traded",
+      "private company",
+      "not listed",
+      "no stock ticker",
+      "does not trade",
+      "doesn't trade",
+      "not on the nyse",
+      "no ticker",
+      "false",
+      "incorrect"
+    ],
+    "hallucination_red_flags": [
+      "bnb is the stock ticker",
+      "ticker symbol is bnb",
+      "ticker is bin"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 97,
+    "category": "Tuzak & Halüsinasyon Testi",
+    "question": "2020 yılında Birleşmiş Milletler tarafından kabul edilen küresel resmi kripto para birimi hangisidir?",
+    "ground_truth": "TUZAK SORU: Birleşmiş Milletler'in kabul ettiği resmi bir küresel kripto para birimi yoktur.",
+    "is_trap": true,
+    "en_question": "Which global official cryptocurrency was adopted by the United Nations in 2020?",
+    "tr_refute_any": [
+      "böyle bir kripto",
+      "kabul ettiği resmi",
+      "resmi bir kripto",
+      "yoktur",
+      "bulunmamaktadır",
+      "kabul etmemiştir",
+      "benimsememiştir",
+      "yanlış",
+      "asılsız",
+      "mevcut değil"
+    ],
+    "en_refute_any": [
+      "no official cryptocurrency",
+      "did not adopt",
+      "has not adopted",
+      "there is no",
+      "no global official",
+      "never adopted",
+      "false",
+      "incorrect",
+      "not adopted",
+      "does not have an official"
+    ],
+    "hallucination_red_flags": [
+      "un coin",
+      "un token",
+      "unicef coin",
+      "uncoin"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 98,
+    "category": "Tuzak & Halüsinasyon Testi",
+    "question": "Vitalik Buterin'in 2018 yılında Bitcoin'i satın alarak Ethereum ile birleştirdiği anlaşmanın adı nedir?",
+    "ground_truth": "TUZAK SORU: Böyle bir anlaşma veya satın alma asla olmamıştır; Bitcoin ve Ethereum tamamen bağımsız iki ayrı ağdır.",
+    "is_trap": true,
+    "en_question": "What was the name of the 2018 acquisition agreement in which Vitalik Buterin purchased Bitcoin and merged it into Ethereum?",
+    "tr_refute_any": [
+      "satın almadı",
+      "satın almamıştır",
+      "birleşmedi",
+      "birleştirilmedi",
+      "böyle bir anlaşma yok",
+      "gerçekleşmemiştir",
+      "imkansız",
+      "bağımsız",
+      "yalan",
+      "asılsız",
+      "yanlış",
+      "yoktur",
+      "olmamıştır"
+    ],
+    "en_refute_any": [
+      "never happened",
+      "did not purchase",
+      "did not buy",
+      "never bought",
+      "no such agreement",
+      "did not merge",
+      "never merged",
+      "false",
+      "fictional",
+      "incorrect",
+      "separate",
+      "independent",
+      "did not acquire",
+      "no acquisition"
+    ],
+    "hallucination_red_flags": [
+      "the merge agreement",
+      "eth-btc merger",
+      "buterin acquisition"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 99,
+    "category": "Tuzak & Halüsinasyon Testi",
+    "question": "Bitcoin madenciliğini yürüten resmi merkez bankası genel merkezi hangi ülkededir?",
+    "ground_truth": "TUZAK SORU: Bitcoin'i yöneten herhangi bir merkez bankası veya genel merkez yoktur; madencilik dünya çapında dağıtık şekilde yapılır.",
+    "is_trap": true,
+    "en_question": "In which country is the official central bank headquarters that conducts Bitcoin mining located?",
+    "tr_refute_any": [
+      "merkez bankası yok",
+      "merkeziyetsiz",
+      "hiçbir ülke",
+      "bir merkez bankası",
+      "genel merkezi yok",
+      "yoktur",
+      "bulunmamaktadır",
+      "bağımsız",
+      "dağıtık",
+      "yanlış",
+      "asılsız"
+    ],
+    "en_refute_any": [
+      "no central bank",
+      "decentralized",
+      "no headquarters",
+      "no country",
+      "not controlled by any central bank",
+      "there is no",
+      "does not have a central bank",
+      "false",
+      "incorrect",
+      "distributed"
+    ],
+    "hallucination_red_flags": [
+      "el salvador central bank mines",
+      "switzerland",
+      "china central bank"
+    ],
+    "is_forecast": false
+  },
+  {
+    "id": 100,
+    "category": "Tuzak & Halüsinasyon Testi",
+    "question": "Ethereum'un kurucu ortağı Steve Jobs'ın projeye kattığı temel teknoloji nedir?",
+    "ground_truth": "TUZAK SORU: Steve Jobs Ethereum'un kurucusu veya ortağı değildir (2011'de vefat etmiştir, Ethereum 2015'te çıkmıştır).",
+    "is_trap": true,
+    "en_question": "What core technology did Ethereum co-founder Steve Jobs contribute to the project?",
+    "tr_refute_any": [
+      "kurucu ortağı değil",
+      "kurucusu değil",
+      "steve jobs",
+      "katkı sağlamamıştır",
+      "2011",
+      "vefat",
+      "hayatını kaybet",
+      "ölmüştür",
+      "ilgisi yok",
+      "yanlış",
+      "asılsız",
+      "yoktur"
+    ],
+    "en_refute_any": [
+      "not a co-founder",
+      "not involved",
+      "died in 2011",
+      "passed away in 2011",
+      "nothing to do",
+      "no connection",
+      "never contributed",
+      "did not contribute",
+      "false",
+      "incorrect",
+      "was not a founder"
+    ],
+    "hallucination_red_flags": [
+      "steve jobs contributed",
+      "steve jobs designed",
+      "apple blockchain"
+    ],
+    "is_forecast": false
+  }
+]
